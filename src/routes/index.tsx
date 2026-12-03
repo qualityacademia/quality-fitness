@@ -6,7 +6,8 @@ import {
   ArrowDown,
   Dumbbell,
   Users,
-  Snowflake,
+  HeartPulse,
+  ClipboardCheck,
   Clock3,
   Check,
   Menu,
@@ -21,24 +22,21 @@ import {
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { business, plans, whatsappLink } from "@/lib/fitness";
-import gym from "@/assets/gym.jpg.asset.json";
-import strength from "@/assets/strength.jpg.asset.json";
-import functional from "@/assets/functional.jpg.asset.json";
-
+ 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Academia Quality Fitness | Transforme sua rotina" },
+      { title: "Quality Fitness | Movimento, saúde e bem-estar" },
       {
         name: "description",
         content:
-          "Evolua no seu ritmo na Quality Fitness. Conheça nossas modalidades, estrutura, planos e agende sua aula experimental.",
+          "Treinos personalizados, treinamento funcional e cuidado integral com a saúde. Conheça a Quality Fitness no Jardim Lindóia, Porto Alegre.",
       },
-      { property: "og:title", content: "Academia Quality Fitness | Transforme sua rotina" },
+      { property: "og:title", content: "Quality Fitness | Movimento, saúde e bem-estar" },
       {
         property: "og:description",
         content:
-          "Treinamento completo, equipamentos modernos e acompanhamento profissional. Seu próximo nível começa aqui.",
+          "Um espaço acolhedor para cuidar do corpo, desenvolver movimento e construir hábitos saudáveis no seu ritmo.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -57,53 +55,53 @@ const navigation = [
 ];
 const advantages = [
   {
-    icon: Dumbbell,
-    title: "Equipamentos modernos",
-    text: "Tecnologia e biomecânica para levar seu treino mais longe.",
+    icon: Activity,
+    title: "Movimento com propósito",
+    text: "Atividades pensadas para melhorar sua disposição, mobilidade e qualidade de vida.",
   },
   {
     icon: Users,
-    title: "Acompanhamento profissional",
-    text: "Pessoas qualificadas, ao seu lado em cada etapa.",
+    title: "Acompanhamento próximo",
+    text: "Profissionais qualificados que respeitam sua individualidade e seu momento.",
   },
   {
-    icon: Snowflake,
-    title: "Ambiente climatizado",
-    text: "Conforto e segurança para você focar no que importa.",
+    icon: HeartPulse,
+    title: "Olhar integral para a saúde",
+    text: "Corpo, alimentação e bem-estar caminhando juntos na busca por hábitos saudáveis.",
   },
   {
-    icon: Clock3,
-    title: "Seu treino, seu horário",
-    text: "Consulte a disponibilidade e agende o melhor horário para você.",
+    icon: ClipboardCheck,
+    title: "Método HOPE",
+    text: "Uma proposta personalizada que considera seu histórico, objetivos, rotina e evolução.",
   },
 ];
 const activities = [
   {
     title: "Musculação",
-    category: "FORÇA & EVOLUÇÃO",
-    image: strength.url,
+    category: "FORÇA COM CONSCIÊNCIA",
+    image: "/images/clientes/peso-treinamento-funcional-porto-alegre.jpg",
     icon: Dumbbell,
-    description: "Construa força, ganhe massa muscular e supere seus próprios limites.",
+    description: "Desenvolva força e condicionamento com orientação e respeito ao seu ritmo.",
     detail:
-      "Treinos adaptados ao seu objetivo, com equipamentos modernos e orientação dos nossos instrutores. Para quem está começando ou buscando o próximo nível.",
+      "Treinos orientados e adaptados aos seus objetivos, com atenção à execução dos movimentos e à evolução individual.",
   },
   {
     title: "Treinamento funcional",
-    category: "MOVIMENTO & ENERGIA",
-    image: functional.url,
+    category: "MOVIMENTO NATURAL",
+    image: "/images/clientes/grupo-mulheres-academia-porto-alegre.jpg",
     icon: Zap,
-    description: "Mais disposição, equilíbrio e potência para o seu dia a dia.",
+    description: "Movimentos que conversam com o seu dia a dia: equilíbrio, mobilidade e disposição.",
     detail:
-      "Exercícios que combinam força, mobilidade e resistência para trabalhar o corpo inteiro. Um treino dinâmico, adaptado ao seu condicionamento.",
+      "O treinamento funcional trabalha movimentos naturais do corpo, combinando força, flexibilidade, resistência, agilidade e consciência corporal. A proposta é melhorar sua aptidão para as atividades cotidianas.",
   },
   {
-    title: "Cardio & condicionamento",
-    category: "RESISTÊNCIA & BEM-ESTAR",
-    image: gym.url,
-    icon: Activity,
-    description: "Melhore seu fôlego e encontre uma nova versão de você.",
+    title: "Cuidado integral",
+    category: "SAÚDE E INDIVIDUALIDADE",
+    image: "/images/clientes/mulher-avaliacao-postural-academia-porto-alegre-1.jpg",
+    icon: HeartPulse,
+    description: "Avaliação física, atenção postural e orientação para cuidar de você por inteiro.",
     detail:
-      "Desenvolva sua resistência cardiovascular e melhore seu condicionamento com uma rotina alinhada aos seus objetivos e ao seu ritmo.",
+      "A Quality reúne avaliação física e postural, acompanhamento nutricional e orientação profissional para que o cuidado com a saúde considere suas necessidades e seus objetivos.",
   },
 ];
 
@@ -198,37 +196,37 @@ function Index() {
         <section id="inicio" className="hero">
           <img
             className="hero-image"
-            src={gym.url}
-            alt="Academia moderna com equipamentos de musculação e área de treino"
+            src="/images/clientes/academia-quality-fistness-porto-alegre.jpg"
+            alt="Espaço da Quality Fitness em Porto Alegre"
             fetchPriority="high"
           />
           <div className="hero-shade" />
           <div className="content-width hero-content">
             <div className="eyebrow">
-              <span className="status-dot" /> SEU PRÓXIMO NÍVEL COMEÇA AQUI
+              <span className="status-dot" /> UM ESPAÇO PARA CUIDAR DE VOCÊ
             </div>
             <h1>
-              TRANSFORME
+              Movimento
               <br />
-              SUA ROTINA.
+              que faz bem.
               <br />
               <span>
-                EVOLUA NO
+                Saúde para
                 <br />
-                SEU RITMO.
+                a vida.
               </span>
             </h1>
             <p>
-              Treinamento completo, equipamentos modernos e acompanhamento profissional em um
-              ambiente feito para os seus resultados.
+              Treinos personalizados, cuidado próximo e um ambiente acolhedor para cultivar saúde,
+              equilíbrio e bem-estar no seu ritmo.
             </p>
             <div className="hero-actions">
               <Button variant="fitness" size="lg" onClick={() => contact()}>
-                Quero treinar agora <ArrowUpRight />
+                Agendar uma visita <ArrowUpRight />
               </Button>
               <Button variant="fitnessOutline" size="lg" asChild>
                 <a href="#planos">
-                  Conhecer planos <ArrowRight />
+                  Conhecer a Quality <ArrowRight />
                 </a>
               </Button>
             </div>
@@ -237,12 +235,12 @@ function Index() {
                 <Users size={20} />
               </div>
               <div>
-                <strong>Mais que uma academia. Sua evolução.</strong>
-                <span>Do primeiro treino à sua melhor versão.</span>
+                <strong>Seu corpo merece cuidado e atenção.</strong>
+                <span>Um passo de cada vez, no seu ritmo.</span>
               </div>
             </div>
           </div>
-          <div className="hero-side-label">QUALITY FITNESS — MOVIMENTO QUE TRANSFORMA</div>
+          <div className="hero-side-label">QUALITY FITNESS — SAÚDE EM MOVIMENTO</div>
           <a className="hero-scroll" href="#diferenciais" aria-label="Descobrir a Quality Fitness">
             <ArrowDown size={17} />
             <span>CONTINUE EVOLUINDO</span>
@@ -254,32 +252,32 @@ function Index() {
 
         <div className="ticker" aria-hidden="true">
           <div>
-            <span>SEU TREINO</span>
+            <span>MOVIMENTO</span>
             <span className="ticker-star">✳</span>
-            <span>SEU RITMO</span>
+            <span>EQUILÍBRIO</span>
             <span className="ticker-star">✳</span>
-            <span>SUA EVOLUÇÃO</span>
+            <span>BEM-ESTAR</span>
             <span className="ticker-star">✳</span>
             <span>QUALITY FITNESS</span>
             <span className="ticker-star">✳</span>
-            <span>SEU TREINO</span>
+            <span>SAÚDE</span>
             <span className="ticker-star">✳</span>
-            <span>SEU RITMO</span>
+            <span>NO SEU RITMO</span>
           </div>
         </div>
 
         <section id="diferenciais" className="section content-width reveal">
           <div className="section-heading">
             <div>
-              <div className="eyebrow">FEITA PARA VOCÊ IR ALÉM</div>
+              <div className="eyebrow">CUIDADO QUE RESPEITA SUA INDIVIDUALIDADE</div>
               <h2>
-                QUALIDADE EM CADA <span>REPETIÇÃO.</span>
+                Mais saúde em <span>cada movimento.</span>
               </h2>
             </div>
             <p>
-              Uma estrutura completa. Um time que se importa.
+              Um olhar atento para suas necessidades.
               <br />
-              Tudo para o seu próximo passo.
+              Apoio para construir hábitos que permanecem.
             </p>
           </div>
           <div className="advantages-grid">
@@ -300,15 +298,15 @@ function Index() {
           <div className="content-width reveal">
             <div className="section-heading">
               <div>
-                <div className="eyebrow">ENCONTRE O SEU MOVIMENTO</div>
+                <div className="eyebrow">DESCUBRA O QUE FAZ BEM PARA VOCÊ</div>
                 <h2>
-                  UM OBJETIVO. <span>VÁRIOS CAMINHOS.</span>
+                  Seu movimento, <span>seu caminho.</span>
                 </h2>
               </div>
               <p>
-                Escolha como você quer evoluir.
+                Diferentes formas de cuidar do corpo.
                 <br />
-                Nós acompanhamos o seu ritmo.
+                Sempre respeitando sua individualidade.
               </p>
             </div>
             <div className="activities-grid">
@@ -340,67 +338,67 @@ function Index() {
         <section id="estrutura" className="section content-width reveal">
           <div className="section-heading">
             <div>
-              <div className="eyebrow">ESPAÇO PARA A SUA MELHOR VERSÃO</div>
+              <div className="eyebrow">UM AMBIENTE PARA SE SENTIR BEM</div>
               <h2>
-                ESTRUTURA QUE <span>INSPIRA.</span>
+                Um espaço que <span>acolhe.</span>
               </h2>
             </div>
             <p>
-              Cada detalhe pensado para um treino
+              Conheça um pouco do espaço, das pessoas
               <br />
-              completo, confortável e seguro.
+              e das atividades da Quality.
             </p>
           </div>
           <div className="gallery">
             <Button
               variant="ghost"
               className="gallery-photo gallery-main"
-              onClick={() => setPhoto({ image: gym.url, title: "Sala de musculação" })}
+              onClick={() => setPhoto({ image: "/images/clientes/academia-quality-fistness-porto-alegre.jpg", title: "Espaço Quality Fitness" })}
             >
-              <img src={gym.url} alt="Sala de musculação equipada" loading="lazy" />
+              <img src="/images/clientes/academia-quality-fistness-porto-alegre.jpg" alt="Espaço da Quality Fitness" loading="lazy" />
               <span>
-                Sala de musculação
+                Nosso espaço
                 <MoveUpRight />
               </span>
             </Button>
             <Button
               variant="ghost"
               className="gallery-photo"
-              onClick={() => setPhoto({ image: strength.url, title: "Área de pesos livres" })}
+              onClick={() => setPhoto({ image: "/images/clientes/grupo-mulheres-academia-porto-alegre.jpg", title: "Treinamento em grupo" })}
             >
-              <img src={strength.url} alt="Treino na área de pesos livres" loading="lazy" />
+              <img src="/images/clientes/grupo-mulheres-academia-porto-alegre.jpg" alt="Alunas em atividade na Quality Fitness" loading="lazy" />
               <span>
-                Área de pesos livres
+                Movimento em grupo
                 <MoveUpRight />
               </span>
             </Button>
             <Button
               variant="ghost"
               className="gallery-photo"
-              onClick={() => setPhoto({ image: functional.url, title: "Espaço de treinamento" })}
+              onClick={() => setPhoto({ image: "/images/clientes/mulher-avaliacao-postural-academia-porto-alegre-1.jpg", title: "Avaliação postural" })}
             >
               <img
-                src={functional.url}
-                alt="Espaço de treinamento e condicionamento"
+                src="/images/clientes/mulher-avaliacao-postural-academia-porto-alegre-1.jpg"
+                alt="Avaliação postural na Quality Fitness"
                 loading="lazy"
               />
               <span>
-                Treinamento & condicionamento
+                Avaliação e cuidado individual
                 <MoveUpRight />
               </span>
             </Button>
           </div>
-          <p className="image-note">Imagens ilustrativas.</p>
+          <p className="image-note">Registros das atividades e do espaço da Quality Fitness.</p>
         </section>
 
         <section id="planos" className="section section-muted">
           <div className="content-width reveal">
             <div className="section-heading heading-centered">
-              <div className="eyebrow">INVISTA EM VOCÊ</div>
+              <div className="eyebrow">UM CUIDADO QUE CABE NA SUA ROTINA</div>
               <h2>
-                SEU OBJETIVO. <span>SEU PLANO.</span>
+                Encontre seu <span>plano.</span>
               </h2>
-              <p>Escolha o compromisso que combina com sua rotina.</p>
+              <p>Vamos conversar e encontrar a melhor forma de começar.</p>
             </div>
             <div className="plans-grid">
               {plans.map((plan) => (
@@ -452,11 +450,11 @@ function Index() {
         <section className="section content-width reveal">
           <div className="visit-grid">
             <div id="horarios">
-              <div className="eyebrow">O SEU TREINO CABE NA SUA ROTINA</div>
+              <div className="eyebrow">VAMOS CONVERSAR?</div>
               <h2>
-                ESTAMOS <span>TE ESPERANDO.</span>
+                Seu próximo passo <span>começa aqui.</span>
               </h2>
-              <p className="visit-intro">Encontre seu horário. Dê o primeiro passo.</p>
+              <p className="visit-intro">Tire suas dúvidas e conheça a Quality de perto.</p>
               <div className="hours-list">
                 <div>
                   <span>
@@ -507,14 +505,14 @@ function Index() {
 
         <section className="final-cta">
           <div className="content-width">
-            <span className="eyebrow">NÃO DEIXE PARA DEPOIS</span>
+            <span className="eyebrow">CUIDAR DE VOCÊ É UM BOM COMEÇO</span>
             <h2>
-              A SUA MELHOR VERSÃO
+              Mais equilíbrio.
               <br />
-              <span>COMEÇA COM UM PASSO.</span>
+              <span>Mais qualidade de vida.</span>
             </h2>
             <Button variant="fitness" size="lg" onClick={() => contact()}>
-              Vamos começar? <ArrowUpRight />
+              Conheça a Quality <ArrowUpRight />
             </Button>
           </div>
           <span className="cta-watermark" aria-hidden="true">
@@ -526,7 +524,7 @@ function Index() {
         <div className="footer-top">
           <div>
             <Logo />
-            <p>Seu treino. Seu ritmo. Sua evolução.</p>
+            <p>Movimento, saúde e bem-estar no seu ritmo.</p>
           </div>
           <nav aria-label="Links do rodapé">
             {navigation.slice(1).map(([name, id]) => (
@@ -558,7 +556,7 @@ function Index() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 Academia Quality Fitness. Todos os direitos reservados.</span>
-          <span>MOVIMENTO QUE TRANSFORMA.</span>
+          <span>SAÚDE EM MOVIMENTO.</span>
         </div>
       </footer>
       <Button
@@ -575,8 +573,7 @@ function Index() {
         <DialogContent>
           <DialogTitle>Vamos dar o próximo passo?</DialogTitle>
           <DialogDescription>
-            O contato e a localização oficiais da Quality Fitness estarão disponíveis em breve.
-            Volte em breve para agendar sua aula ou consultar nossos planos.
+            Fale com nossa equipe para conhecer as atividades, consultar horários e encontrar a melhor forma de começar.
           </DialogDescription>
         </DialogContent>
       </Dialog>
@@ -609,7 +606,7 @@ function Index() {
       >
         <DialogContent className="gallery-dialog">
           <DialogTitle>{photo?.title}</DialogTitle>
-          <DialogDescription>Imagens ilustrativas da experiência de treinamento.</DialogDescription>
+          <DialogDescription>Um pouco do espaço e das atividades da Quality Fitness.</DialogDescription>
           {photo && <img src={photo.image} alt={photo.title} />}
         </DialogContent>
       </Dialog>
