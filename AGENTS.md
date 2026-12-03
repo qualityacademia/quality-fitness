@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the institutional experience at the index route with in-page section anchors, because the brief explicitly requires a single scrolling page.
+- Keep contact configuration and plan definitions in src/lib/fitness.ts; unknown prices remain under consultation to avoid publishing invented commercial data.
+- Use semantic OKLCH tokens and fitness Button variants for all page styling and actions to preserve the brand design system.
+- Store stock photos as Lovable asset pointers and label the gallery illustrative so reference photography is not represented as the actual facility.
