@@ -35,29 +35,29 @@
 :root,
 .dark {
   color-scheme: dark;
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.97 0 0);
-  --card: oklch(0.19 0 0);
-  --primary: oklch(0.932 0.218 117);
-  --primary-foreground: oklch(0.13 0 0);
-  --secondary: oklch(0.18 0 0);
-  --muted-foreground: oklch(0.66 0 0);
-  --border: oklch(0.3 0 0);
+  --background: oklch(0.17 0.008 145);
+  --foreground: oklch(0.965 0.006 105);
+  --card: oklch(0.215 0.008 145);
+  --primary: oklch(0.86 0.145 122);
+  --primary-foreground: oklch(0.17 0.018 145);
+  --secondary: oklch(0.205 0.01 145);
+  --muted-foreground: oklch(0.70 0.008 120);
+  --border: oklch(0.33 0.01 145);
   --destructive: oklch(0.65 0.2 25);
-  --contact: oklch(0.78 0.2 148);
-  --overlay: oklch(0.08 0 0);
+  --contact: oklch(0.75 0.13 148);
+  --overlay: oklch(0.105 0.008 145);
   --radius: 6px;
-  --header-glass: oklch(0.145 0 0 / 94%);
+  --header-glass: oklch(0.17 0.008 145 / 94%);
   --hero-gradient: linear-gradient(
     90deg,
     var(--background) 0%,
-    oklch(0.145 0 0 / 95%) 25%,
-    oklch(0.145 0 0 / 68%) 47%,
+    oklch(0.17 0.008 145 / 95%) 25%,
+    oklch(0.17 0.008 145 / 70%) 47%,
     oklch(0.145 0 0 / 10%) 80%
   );
   --hero-bottom: linear-gradient(0deg, var(--background), transparent 30%);
-  --photo-gradient: linear-gradient(0deg, oklch(0.08 0 0 / 90%), transparent 65%);
-  --shadow-contact: 0 4px 25px oklch(0.08 0 0 / 45%);
+  --photo-gradient: linear-gradient(0deg, oklch(0.105 0.008 145 / 90%), transparent 65%);
+  --shadow-contact: 0 4px 25px oklch(0.105 0.008 145 / 42%);
 }
 @layer base {
   * {
@@ -1242,116 +1242,4 @@
   color: var(--primary);
   flex-shrink: 0;
   margin-top: 2px;
-}
-
-
-/* Quality Fitness — identidade acolhedora, natural e orientada ao bem-estar */
-:root,
-.dark {
-  color-scheme: light;
-  --background: oklch(0.975 0.012 92);
-  --foreground: oklch(0.27 0.025 145);
-  --card: oklch(0.992 0.008 92);
-  --primary: oklch(0.49 0.075 145);
-  --primary-foreground: oklch(0.985 0.008 92);
-  --secondary: oklch(0.935 0.022 105);
-  --muted-foreground: oklch(0.49 0.025 110);
-  --border: oklch(0.87 0.022 105);
-  --destructive: oklch(0.58 0.18 25);
-  --contact: oklch(0.52 0.09 145);
-  --overlay: oklch(0.2 0.025 145 / 78%);
-  --header-glass: oklch(0.975 0.012 92 / 92%);
-  --hero-gradient: linear-gradient(90deg, oklch(0.18 0.025 145 / 92%) 0%, oklch(0.2 0.025 145 / 78%) 36%, oklch(0.2 0.025 145 / 32%) 72%, oklch(0.2 0.025 145 / 8%) 100%);
-  --hero-bottom: linear-gradient(0deg, oklch(0.18 0.025 145 / 34%), transparent 36%);
-  --photo-gradient: linear-gradient(0deg, oklch(0.18 0.025 145 / 78%), transparent 72%);
-  --shadow-contact: 0 8px 28px oklch(0.2 0.025 145 / 18%);
-}
-:root { --font-display: "DM Sans", sans-serif; }
-body { background: var(--background); }
-h1, h2 { font-family: "DM Sans", sans-serif; letter-spacing: -0.045em; }
-h2 { font-size: clamp(34px, 4vw, 48px); font-weight: 500; line-height: 1.12; }
-h2 span { color: var(--primary); }
-.site-header { border-bottom-color: color-mix(in oklab, var(--border) 75%, transparent); box-shadow: 0 4px 24px oklch(0.2 0.025 145 / 4%); }
-.brand-mark { color: var(--primary); }
-.brand-name { color: var(--foreground); font-weight: 700; letter-spacing: -0.04em; }
-.brand-name > span { color: var(--primary); letter-spacing: 0.13em; }
-.desktop-nav { color: color-mix(in oklab, var(--foreground) 72%, transparent); }
-.desktop-nav a:first-child, .desktop-nav a:hover, .site-footer a:hover { color: var(--primary); }
-.fitness-button { border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0; }
-.header-cta { border-radius: 999px; }
-.hero { min-height: 760px; }
-.hero-image { object-position: center 44%; filter: saturate(0.82); }
-.hero-content { padding-top: 92px; }
-.hero h1 { max-width: 720px; font-size: clamp(58px, 7.2vw, 88px); line-height: 1.02; font-weight: 500; letter-spacing: -0.055em; text-transform: none; }
-.hero h1 span { color: oklch(0.86 0.055 125); }
-.hero-content > p { color: oklch(0.95 0.012 95 / 88%); font-size: 15px; line-height: 1.8; max-width: 460px; }
-.hero .eyebrow { color: oklch(0.88 0.055 125); letter-spacing: 0.12em; }
-.status-dot { background: oklch(0.82 0.08 135); }
-.hero-proof strong { font-size: 12px; }
-.hero-proof span { font-size: 11px; color: oklch(0.95 0.012 95 / 76%); }
-.proof-icon { border-color: oklch(0.95 0.012 95 / 40%); color: oklch(0.88 0.055 125); }
-.hero-side-label, .hero-scroll, .hero-number { color: oklch(0.96 0.01 95 / 82%); }
-.hero-scroll svg { color: oklch(0.88 0.055 125); }
-.ticker { background: oklch(0.89 0.035 125); color: oklch(0.31 0.045 145); padding-block: 17px; }
-.ticker > div { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.1em; }
-.ticker-star { color: var(--primary); }
-.section { padding-block: 100px; }
-.section-muted { background: oklch(0.945 0.018 100); }
-.eyebrow, .small-label { color: var(--primary); letter-spacing: 0.11em; }
-.eyebrow { font-size: 10px; }
-.section-heading { margin-bottom: 44px; }
-.advantages-grid { gap: 16px; }
-.advantage, .activity-card, .plan-card, .location { border-radius: 14px; }
-.advantage { background: oklch(0.992 0.008 92 / 78%); border-color: var(--border); padding: 30px 26px; }
-.advantage-top { margin-bottom: 32px; }
-.advantage-top svg, .activity-icon, .gallery-photo > span svg, .plan-card li svg, .location-bottom svg { color: var(--primary); }
-.advantage h3 { font-size: 15px; font-weight: 600; letter-spacing: -0.02em; }
-.advantage p, .section-heading > p { font-size: 13px; line-height: 1.8; }
-.activities-grid { gap: 22px; }
-.activity-card { background: var(--card); border-color: var(--border); }
-.activity-image { height: 260px; }
-.activity-image img { filter: saturate(0.78); }
-.activity-card:hover img { filter: saturate(0.95); }
-.activity-image::after { background: linear-gradient(0deg, oklch(0.18 0.025 145 / 50%), transparent 55%); }
-.activity-icon { color: white; }
-.activity-body { padding: 27px; }
-.activity-body h3 { font-family: "DM Sans", sans-serif; font-size: 25px; font-weight: 600; letter-spacing: -0.035em; }
-.activity-body p { font-size: 13px; line-height: 1.8; min-height: 70px; }
-.activity-link { color: var(--primary); font-size: 12px; }
-.gallery { gap: 18px; grid-template-rows: 240px 240px; }
-.gallery-photo { border-radius: 14px; }
-.gallery-photo img { filter: saturate(0.82); }
-.image-note { font-size: 11px; }
-.plan-card { background: var(--card); padding: 36px 30px; }
-.plan-featured { border-color: color-mix(in oklab, var(--primary) 65%, var(--border)); background: oklch(0.965 0.018 125); }
-.plan-badge { border-radius: 999px; font-size: 10px; letter-spacing: 0.04em; }
-.plan-card h3 { font-family: "DM Sans", sans-serif; font-size: 27px; font-weight: 600; letter-spacing: -0.03em; }
-.plan-price { font-size: 18px; font-weight: 600; }
-.plan-card li { font-size: 12px; }
-.visit-grid { gap: 70px; }
-.hours-list > div { align-items: center; }
-.hours-list > div > span:first-child { display: inline-flex; align-items: center; gap: 9px; }
-.location { background: var(--card); }
-.map-surface { background: var(--secondary); }
-.final-cta { background: oklch(0.91 0.035 125); border-color: var(--border); }
-.final-cta h2 { font-size: clamp(38px, 5vw, 58px); font-weight: 500; }
-.final-cta .eyebrow { color: var(--primary); }
-.cta-watermark { color: var(--primary); opacity: 0.045; }
-.site-footer { padding-top: 56px; }
-.footer-top p, .footer-address, .footer-bottom { color: var(--muted-foreground); }
-.footer-contact { display: flex; align-items: center; gap: 12px; }
-.floating-contact { border-radius: 50%; }
-.dialog-photo { border-radius: 12px; }
-@media (max-width: 900px) { .hero-content { padding-top: 72px; } }
-@media (max-width: 600px) {
-  .hero { min-height: 730px; }
-  .hero-image { opacity: 0.8; object-position: 58% center; }
-  .hero-shade { background: linear-gradient(90deg, oklch(0.18 0.025 145 / 92%), oklch(0.18 0.025 145 / 68%) 70%, oklch(0.18 0.025 145 / 38%)); }
-  .hero-content { padding-top: 65px; }
-  .hero h1 { font-size: clamp(54px, 14vw, 70px); }
-  .hero-content > p { font-size: 13px; }
-  .section { padding-block: 68px; }
-  .activity-image { height: 250px; }
-  .gallery { grid-template-rows: 245px 180px; }
-  .plan-card { padding: 30px 25px; }
 }
