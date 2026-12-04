@@ -28,17 +28,17 @@ import functional from "@/assets/functional.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Quality Fitness | Treino, saúde e bem-estar" },
+      { title: "Quality Fitness | Academia e treinamento personalizado em Porto Alegre" },
       {
         name: "description",
         content:
-          "Treinamento personalizado, movimento e cuidado com a saúde. Conheça a Quality Fitness e encontre uma rotina que combina com você.",
+          "Desde 1997, a Quality Fitness transforma a relação das pessoas com o exercício por meio de treinamento personalizado, acompanhamento profissional e cuidado integral com a saúde em Porto Alegre.",
       },
       { property: "og:title", content: "Academia Quality Fitness | Transforme sua rotina" },
       {
         property: "og:description",
         content:
-          "Musculação, treinamento funcional e acompanhamento próximo para evoluir com saúde, equilíbrio e consistência.",
+          "Treinamento funcional personalizado, programa de emagrecimento, avaliação física e acompanhamento nutricional na Zona Norte de Porto Alegre.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -58,52 +58,52 @@ const navigation = [
 const advantages = [
   {
     icon: Dumbbell,
-    title: "Treino com propósito",
-    text: "Uma estrutura preparada para apoiar seus objetivos e sua evolução, no seu ritmo.",
+    title: "Método HOPE",
+    text: "Um ponto de partida individual: conhecemos seu histórico, seus objetivos e sua rotina para orientar um treino feito para você.",
   },
   {
     icon: Users,
-    title: "Acompanhamento próximo",
-    text: "Orientação profissional e atenção à sua individualidade em cada etapa.",
+    title: "Avaliação física",
+    text: "Medidas, composição corporal, hábitos e objetivos ajudam a construir um caminho coerente com suas necessidades.",
   },
   {
     icon: Snowflake,
-    title: "Bem-estar em cada treino",
-    text: "Um ambiente confortável para você se movimentar e cuidar da saúde.",
+    title: "Cuidado integrado",
+    text: "Treinamento e orientação nutricional caminham juntos para apoiar uma evolução mais saudável e consistente.",
   },
   {
     icon: Clock3,
-    title: "Uma rotina que funciona",
-    text: "Encontre uma opção que combine com sua rotina e seus objetivos.",
+    title: "Experiência desde 1997",
+    text: "Uma história construída com atenção às pessoas, acompanhamento próximo e incentivo a hábitos mais saudáveis.",
   },
 ];
 const activities = [
   {
-    title: "Musculação",
-    category: "FORÇA E EQUILÍBRIO",
-    image: strength.url,
-    icon: Dumbbell,
-    description: "Desenvolva força e condicionamento com orientação e respeito ao seu ritmo.",
-    detail:
-      "Treinos orientados e adaptados aos seus objetivos, com atenção à execução dos movimentos e à evolução individual.",
-  },
-  {
     title: "Treinamento funcional",
-    category: "MOVIMENTO E DISPOSIÇÃO",
-    image: functional.url,
-    icon: Zap,
-    description: "Movimentos que ajudam a desenvolver mobilidade, equilíbrio e disposição para o dia a dia.",
+    category: "MOVIMENTO PARA A VIDA",
+    image: "/images/clientes/treinamento-funcional-personalizado-academia-quality-porto-alegre.jpg",
+    icon: Activity,
+    description: "Exercícios baseados nos movimentos do dia a dia, com foco em mobilidade, força, equilíbrio e condicionamento.",
     detail:
-      "Uma combinação dinâmica de força, mobilidade e resistência, adaptada ao seu condicionamento e aos seus objetivos.",
+      "O método funcional trabalha movimentos naturais como agachar, empurrar, puxar, girar e carregar. Na Quality, o treino é pensado de forma individualizada para desenvolver capacidades úteis dentro e fora da academia.",
   },
   {
-    title: "Cardio e condicionamento",
-    category: "SAÚDE E CONDICIONAMENTO",
-    image: gym.url,
-    icon: Activity,
-    description: "Cuide da saúde cardiovascular e desenvolva resistência respeitando seu próprio ritmo.",
+    title: "Programa de emagrecimento",
+    category: "PROGRAMA DE 12 SEMANAS",
+    image: "/images/clientes/mulher-programa-emagrecimento-academia-quality-1.png",
+    icon: Zap,
+    description: "Uma proposta que une exercício, avaliação e orientação para construir hábitos mais saudáveis.",
     detail:
-      "Atividades para desenvolver sua resistência cardiovascular e seu condicionamento com uma rotina alinhada aos seus objetivos.",
+      "O programa de 12 semanas parte de uma avaliação física e considera suas necessidades, rotina e objetivos. Treinamento e orientação nutricional são combinados para apoiar uma mudança gradual e sustentável.",
+  },
+  {
+    title: "Acompanhamento nutricional",
+    category: "ALIMENTAÇÃO E SAÚDE",
+    image: "/images/clientes/acompanhamento-nutricional-academia-porto-alegre.jpg",
+    icon: Users,
+    description: "Orientação nutricional alinhada ao seu treino, seus hábitos e seus objetivos.",
+    detail:
+      "A Quality apresenta o acompanhamento nutricional como parte de um cuidado integrado: alimentação e atividade física se complementam, respeitando as necessidades e os objetivos de cada pessoa.",
   },
 ];
 
@@ -198,32 +198,30 @@ function Index() {
         <section id="inicio" className="hero">
           <img
             className="hero-image"
-            src={gym.url}
-            alt="Academia moderna com equipamentos de musculação e área de treino"
+            src="/images/clientes/equipamentos-academia-funcional-porto-alegre-1.jpg"
+            alt="Equipamentos de treinamento funcional da Quality Fitness em Porto Alegre"
             fetchPriority="high"
           />
           <div className="hero-shade" />
           <div className="content-width hero-content">
             <div className="eyebrow">
-              <span className="status-dot" /> MOVIMENTO E SAÚDE NO SEU RITMO
+              <span className="status-dot" /> DESDE 1997 · TREINAMENTO PERSONALIZADO EM PORTO ALEGRE
             </div>
             <h1>
-              CUIDE DO SEU CORPO.
+              MAIS SAÚDE.
               <br />
-              MOVIMENTE-SE.
+              MAIS VIDA.
               <br />
               <span>
-                ENCONTRE SEU
-                <br />
-                EQUILÍBRIO.
+                MAIS QUALITY.
               </span>
             </h1>
             <p>
-              Musculação, treinamento funcional e acompanhamento profissional em um ambiente pensado para você cuidar do corpo, ganhar disposição e construir hábitos saudáveis.
+              Uma academia com olhar individual para cada pessoa. Treinamento funcional, programa de emagrecimento e acompanhamento profissional para transformar sua relação com o exercício.
             </p>
             <div className="hero-actions">
-              <Button variant="fitness" size="lg" onClick={() => contact()}>
-                Quero conhecer a Quality <ArrowUpRight />
+              <Button variant="fitness" size="lg" onClick={() => contact("Olá! Quero saber como funciona o free pass de 5 dias da Quality Fitness.")}>
+                Quero meu free pass <ArrowUpRight />
               </Button>
               <Button variant="fitnessOutline" size="lg" asChild>
                 <a href="#planos">
@@ -236,8 +234,8 @@ function Index() {
                 <Users size={20} />
               </div>
               <div>
-                <strong>Mais do que treinar: cuidar de você.</strong>
-                <span>Acompanhamento e movimento para cada etapa da sua jornada.</span>
+                <strong>Uma história de cuidado com pessoas.</strong>
+                <span>Quality Fitness: experiência, acolhimento e evolução desde 1997.</span>
               </div>
             </div>
           </div>
@@ -270,15 +268,15 @@ function Index() {
         <section id="diferenciais" className="section content-width reveal">
           <div className="section-heading">
             <div>
-              <div className="eyebrow">CUIDADO E EVOLUÇÃO, NO SEU RITMO</div>
+              <div className="eyebrow">NOSSO JEITO DE CUIDAR</div>
               <h2>
-                MAIS SAÚDE EM CADA <span>MOVIMENTO.</span>
+                ESPECIALISTAS EM <span>PESSOAS.</span>
               </h2>
             </div>
             <p>
-              Uma estrutura preparada para receber você. Um time que acompanha sua evolução.
+              O método HOPE começa entendendo quem você é e o que deseja alcançar.
               <br />
-              Tudo para você seguir em frente com confiança.
+              Seu treino evolui junto com você.
             </p>
           </div>
           <div className="advantages-grid">
@@ -345,9 +343,9 @@ function Index() {
               </h2>
             </div>
             <p>
-              Um ambiente preparado para uma experiência de treino
+              Desde 1997, a Quality acredita que atividade física precisa fazer sentido para a vida real.
               <br />
-              confortável, segura e acolhedora.
+              Aqui, cada pessoa importa.
             </p>
           </div>
           <div className="gallery">
@@ -389,17 +387,17 @@ function Index() {
               </span>
             </Button>
           </div>
-          <p className="image-note">Imagens ilustrativas.</p>
+          <p className="image-note">Registros e imagens de referência da Quality Fitness.</p>
         </section>
 
         <section id="planos" className="section section-muted">
           <div className="content-width reveal">
             <div className="section-heading heading-centered">
-              <div className="eyebrow">UM PLANO QUE COMBINA COM VOCÊ</div>
+              <div className="eyebrow">O PRÓXIMO PASSO É SEU</div>
               <h2>
-                SUA ROTINA. <span>SEU PLANO.</span>
+                COMECE COM UM <span>FREE PASS.</span>
               </h2>
-              <p>Converse com nossa equipe e encontre a opção mais adequada aos seus objetivos.</p>
+              <p>Experimente a Quality por 5 dias e converse com nossa equipe sobre o programa ideal para você.</p>
             </div>
             <div className="plans-grid">
               {plans.map((plan) => (
@@ -451,11 +449,11 @@ function Index() {
         <section className="section content-width reveal">
           <div className="visit-grid">
             <div id="horarios">
-              <div className="eyebrow">COMECE NO SEU RITMO</div>
+              <div className="eyebrow">VENHA CONHECER A QUALITY</div>
               <h2>
-                VAMOS <span>CUIDAR DE VOCÊ?</span>
+                SUA SAÚDE MERECE <span>ATENÇÃO.</span>
               </h2>
-              <p className="visit-intro">Tire suas dúvidas e conheça a Quality Fitness.</p>
+              <p className="visit-intro">Estamos na Zona Norte de Porto Alegre. Fale com nossa equipe e agende sua visita.</p>
               <div className="hours-list">
                 <div>
                   <span>
@@ -467,8 +465,8 @@ function Index() {
                 </div>
                 <p>Consulte os dias e horários disponíveis com nossa equipe pelo WhatsApp.</p>
               </div>
-              <Button variant="fitness" size="lg" onClick={() => contact()}>
-                Agendar minha aula experimental <ArrowUpRight />
+              <Button variant="fitness" size="lg" onClick={() => contact("Olá! Quero conhecer a Quality Fitness e saber sobre o free pass de 5 dias.")}>
+                Quero conhecer a academia <ArrowUpRight />
               </Button>
             </div>
             <div id="localizacao" className="location">
@@ -506,14 +504,14 @@ function Index() {
 
         <section className="final-cta">
           <div className="content-width">
-            <span className="eyebrow">UM PASSO DE CADA VEZ</span>
+            <span className="eyebrow">QUALITY FITNESS · PORTO ALEGRE</span>
             <h2>
-              MAIS SAÚDE E DISPOSIÇÃO
+              SUA HISTÓRIA COM O MOVIMENTO
               <br />
-              <span>COMEÇAM COM MOVIMENTO.</span>
+              <span>PODE COMEÇAR AQUI.</span>
             </h2>
-            <Button variant="fitness" size="lg" onClick={() => contact()}>
-              Quero conhecer <ArrowUpRight />
+            <Button variant="fitness" size="lg" onClick={() => contact("Olá! Quero saber mais sobre o free pass de 5 dias da Quality Fitness.")}>
+              Experimentar 5 dias grátis <ArrowUpRight />
             </Button>
           </div>
           <span className="cta-watermark" aria-hidden="true">
