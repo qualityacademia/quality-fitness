@@ -1750,3 +1750,19 @@ body {
     opacity: .045;
   }
 }
+
+.site-header .header-social-facebook {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  color: rgba(255,255,255,.92);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+}
+.site-header .header-social-facebook:hover {
+  color: #fff;
+  background: rgba(255,255,255,.12);
+}
+@media (max-width: 700px) {
+  .site-header .header-social-facebook { display: none; }
+}
