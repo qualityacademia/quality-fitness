@@ -49,11 +49,12 @@ export const Route = createFileRoute("/")({
 
 const navigation = [
   ["Início", "inicio"],
+  ["Sobre", "sobre"],
+  ["Método", "metodo"],
   ["Modalidades", "modalidades"],
-  ["Estrutura", "estrutura"],
+  ["Histórias", "depoimentos"],
   ["Planos", "planos"],
-  ["Horários", "horarios"],
-  ["Localização", "localizacao"],
+  ["Contato", "localizacao"],
 ];
 const advantages = [
   {
@@ -205,7 +206,7 @@ function Index() {
           />
           <div className="hero-shade" />
           <div className="content-width hero-content">
-            <div className="eyebrow">
+            <div className="eyebrow hero-eyebrow">
               <span className="status-dot" /> DESDE 1997 · TREINAMENTO PERSONALIZADO EM PORTO ALEGRE
             </div>
             <h1>
@@ -266,6 +267,22 @@ function Index() {
           </div>
         </div>
 
+        <section id="sobre" className="section story-section content-width reveal">
+          <div className="story-copy">
+            <div className="eyebrow">UMA HISTÓRIA QUE COMEÇOU EM 1997</div>
+            <h2>EXERCÍCIO É SOBRE <span>VIVER MELHOR.</span></h2>
+            <p>A Quality Fitness nasceu em 1997 como um studio de treinamento personalizado, com uma ideia que continua no centro de tudo: olhar para cada pessoa de forma única e ajudar a construir uma relação mais saudável com o movimento.</p>
+            <p>Ao longo dessa trajetória, aprendemos que o desafio nem sempre é saber o que fazer — muitas vezes, é encontrar motivação, orientação e um ambiente acolhedor para seguir em frente. Por isso, nossos programas respeitam a individualidade e acompanham cada etapa da evolução.</p>
+            <p>Mais do que oferecer exercícios, queremos fazer parte de uma mudança possível, consistente e que faça sentido na vida real.</p>
+            <div className="story-signature"><strong>Quality Fitness</strong><span>Movimento, saúde e cuidado desde 1997.</span></div>
+          </div>
+          <div className="story-image-wrap">
+            <img src="/images/clientes/ana-karine-academia-quality-porto-alegre.png" alt="Ana Karine, fundadora da Quality Fitness" loading="lazy" />
+            <div className="story-image-caption"><strong>Ana Karine</strong><span>Fundadora da Quality Fitness</span></div>
+            <span className="story-year">1997</span>
+          </div>
+        </section>
+
         <section id="diferenciais" className="section content-width reveal">
           <div className="section-heading">
             <div>
@@ -291,6 +308,24 @@ function Index() {
                 <p>{text}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section id="metodo" className="section method-section">
+          <div className="content-width reveal">
+            <div className="method-intro">
+              <div>
+                <div className="eyebrow">UM CAMINHO PENSADO PARA VOCÊ</div>
+                <h2>MÉTODO <span>HOPE.</span></h2>
+              </div>
+              <p>Uma proposta de acompanhamento que começa com um diagnóstico individual e segue com planejamento, orientação e ajustes ao longo do caminho.</p>
+            </div>
+            <div className="method-steps">
+              <article><span>01</span><div><h3>Conhecer</h3><p>Entender seu histórico de exercícios, objetivos, rotina e aspectos físicos relevantes.</p></div></article>
+              <article><span>02</span><div><h3>Planejar</h3><p>Construir uma estratégia personalizada de treinamento e orientação, alinhada ao que você busca.</p></div></article>
+              <article><span>03</span><div><h3>Acompanhar</h3><p>Observar sua evolução, rever resultados e adaptar o programa sempre que necessário.</p></div></article>
+              <article><span>04</span><div><h3>Evoluir</h3><p>Desenvolver consistência e autonomia para que hábitos saudáveis façam parte da sua vida.</p></div></article>
+            </div>
           </div>
         </section>
 
@@ -389,6 +424,44 @@ function Index() {
             </Button>
           </div>
           <p className="image-note">Registros e imagens de referência da Quality Fitness.</p>
+        </section>
+
+        <section id="depoimentos" className="section testimonials-section content-width reveal">
+          <div className="section-heading">
+            <div><div className="eyebrow">QUEM VIVE A QUALITY</div><h2>HISTÓRIAS DE <span>EVOLUÇÃO.</span></h2></div>
+            <p>Uma comunidade construída com movimento, parceria e relações que vão muito além do treino.</p>
+          </div>
+          <div className="testimonials-grid">
+            <article className="testimonial-card">
+              <div className="testimonial-stars">★★★★★</div>
+              <p>Jorge conta que a atividade física faz parte da sua rotina há décadas e destaca o compromisso dos profissionais, as amizades e o incentivo mútuo entre os alunos.</p>
+              <div className="testimonial-person"><img src="/images/clientes/aluno-jorge-namba-250x250.jpg" alt="" loading="lazy" /><span><strong>Jorge Namba</strong><small>Aluno Quality</small></span></div>
+            </article>
+            <article className="testimonial-card testimonial-featured">
+              <div className="testimonial-stars">★★★★★</div>
+              <p>Kátia destaca o ambiente acolhedor e a equipe qualificada, que a recebe com atenção e preocupação genuína com seu bem-estar.</p>
+              <div className="testimonial-person"><img src="/images/clientes/aluna-quality-katia-costa-250x250.jpg" alt="" loading="lazy" /><span><strong>Kátia Costa</strong><small>Aluna Quality</small></span></div>
+            </article>
+            <article className="testimonial-card">
+              <div className="testimonial-stars">★★★★★</div>
+              <p>Ana Paula compartilha que mudou sua relação com a academia: encontrou um ambiente agradável, professores competentes e uma equipe que a motiva.</p>
+              <div className="testimonial-person"><img src="/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg" alt="" loading="lazy" /><span><strong>Ana Paula Domingues</strong><small>Aluna Quality</small></span></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="eventos" className="section events-section">
+          <div className="content-width reveal">
+            <div className="section-heading">
+              <div><div className="eyebrow">CONEXÃO QUE ACONTECE DENTRO E FORA DO TREINO</div><h2>MUITO ALÉM DA <span>ACADEMIA.</span></h2></div>
+              <p>Aprender, compartilhar experiências e criar vínculos também faz parte de uma vida mais saudável.</p>
+            </div>
+            <div className="events-grid">
+              <article className="event-card event-main"><img src="/images/clientes/aula-gastronomia-quality-porto-alegre.jpg" alt="Encontro de gastronomia e alimentação saudável" loading="lazy" /><div><span>ALIMENTAÇÃO DE VERDADE</span><h3>Cozinhando com as alunas</h3><p>Um encontro descontraído para vivenciar a alimentação de verdade, trocar experiências e descobrir novos sabores.</p></div></article>
+              <article className="event-card"><img src="/images/clientes/evento-academia-quality-porto-alegre.jpg" alt="Evento e integração entre alunos da Quality" loading="lazy" /><div><span>COMUNIDADE</span><h3>Encontros que inspiram</h3><p>Momentos com profissionais e convidados para aprender e se inspirar a cuidar da saúde.</p></div></article>
+              <article className="event-card"><img src="/images/clientes/grupo-alunos-evento-quality.jpg" alt="Alunos reunidos em evento da Quality Fitness" loading="lazy" /><div><span>JUNTOS É MELHOR</span><h3>Uma comunidade de verdade</h3><p>Mais convivência, amizade e incentivo para manter o movimento presente na rotina.</p></div></article>
+            </div>
+          </div>
         </section>
 
         <section id="planos" className="section section-muted">
@@ -505,7 +578,7 @@ function Index() {
 
         <section className="final-cta">
           <div className="content-width">
-            <span className="eyebrow">QUALITY FITNESS · PORTO ALEGRE</span>
+            <span className="eyebrow final-eyebrow">QUALITY FITNESS · PORTO ALEGRE</span>
             <h2>
               SUA HISTÓRIA COM O MOVIMENTO
               <br />
