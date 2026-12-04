@@ -10,7 +10,6 @@ import {
   Users,
   Snowflake,
   Clock3,
-  Check,
   Menu,
   X,
   MapPin,
@@ -22,7 +21,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import { business, plans, whatsappLink } from "@/lib/fitness";
+import { business, whatsappLink } from "@/lib/fitness";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -108,6 +107,14 @@ const activities = [
     detail:
       "A Quality apresenta o acompanhamento nutricional como parte de um cuidado integrado: alimentação e atividade física se complementam, respeitando as necessidades e os objetivos de cada pessoa.",
   },
+];
+
+const testimonials = [
+  { name: "Jorge Namba", image: "/images/clientes/aluno-jorge-namba-250x250.jpg", quote: "O exercício físico sempre fez parte da minha vida. Na Quality encontro profissionais comprometidos, parceiros e preocupados com o desempenho dos alunos. Com a convivência, os colegas tornam-se amigos." },
+  { name: "Kátia Costa", image: "/images/clientes/aluna-quality-katia-costa-250x250.jpg", quote: "Uma das razões que me motivam a sair do trabalho direto para a academia é o ambiente acolhedor, cercada por uma equipe qualificada e preocupada com o nosso bem-estar." },
+  { name: "Ana Paula Domingues", image: "/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg", quote: "Nunca fui muito fã de exercícios, mas o ambiente agradável, os professores competentes e a direção focada na satisfação dos alunos mudaram minha opinião. Hoje minhas horas na academia são felizes." },
+  { name: "Rubens Xavier", image: "/images/clientes/aluno-quality-rubens-xavier-250x250.jpg", quote: "Frequento a academia há 22 anos. Aqui encontro cuidado com minha saúde, amizade e um ambiente alegre e relaxante." },
+  { name: "Guilherme Borella", image: "/images/clientes/aluno-guilherme-borella-250x250.jpg", quote: "Muito mais que uma academia, a Quality para mim é um estilo de vida." },
 ];
 
 function Logo() {
@@ -477,40 +484,20 @@ function Index() {
           </div>
           <div className="testimonial-carousel" aria-label="Depoimentos de alunos">
             <div className="testimonials-grid">
-              {[
-                { name: "Jorge Namba", image: "/images/clientes/aluno-jorge-namba-250x250.jpg", quote: "O exercício físico sempre fez parte da minha vida. Na Quality encontro profissionais comprometidos, parceiros e preocupados com o desempenho dos alunos. Com a convivência, os colegas tornam-se amigos." },
-                { name: "Kátia Costa", image: "/images/clientes/aluna-quality-katia-costa-250x250.jpg", quote: "Uma das razões que me motivam a sair do trabalho direto para a academia é o ambiente acolhedor, cercada por uma equipe qualificada e preocupada com o nosso bem-estar." },
-                { name: "Ana Paula Domingues", image: "/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg", quote: "Nunca fui muito fã de exercícios, mas o ambiente agradável, os professores competentes e a direção focada na satisfação dos alunos mudaram minha opinião. Hoje minhas horas na academia são felizes." },
-                { name: "Rubens Xavier", image: "/images/clientes/aluno-quality-rubens-xavier-250x250.jpg", quote: "Frequento a academia há 22 anos. Aqui encontro cuidado com minha saúde, amizade e um ambiente alegre e relaxante." },
-                { name: "Guilherme Borella", image: "/images/clientes/aluno-guilherme-borella-250x250.jpg", quote: "Muito mais que uma academia, a Quality para mim é um estilo de vida." },
-              ][testimonialIndex] && (
-                <article className="testimonial-card testimonial-active" aria-live="polite">
-                  <div className="testimonial-stars" aria-label="Depoimento de aluno">★★★★★</div>
-                  <p>“{[
-                    "O exercício físico sempre fez parte da minha vida. Na Quality encontro profissionais comprometidos, parceiros e preocupados com o desempenho dos alunos. Com a convivência, os colegas tornam-se amigos.",
-                    "Uma das razões que me motivam a sair do trabalho direto para a academia é o ambiente acolhedor, cercada por uma equipe qualificada e preocupada com o nosso bem-estar.",
-                    "Nunca fui muito fã de exercícios, mas o ambiente agradável, os professores competentes e a direção focada na satisfação dos alunos mudaram minha opinião. Hoje minhas horas na academia são felizes.",
-                    "Frequento a academia há 22 anos. Aqui encontro cuidado com minha saúde, amizade e um ambiente alegre e relaxante.",
-                    "Muito mais que uma academia, a Quality para mim é um estilo de vida."
-                  ][testimonialIndex]}”</p>
-                  <div className="testimonial-person">
-                    <img src={[
-                      "/images/clientes/aluno-jorge-namba-250x250.jpg",
-                      "/images/clientes/aluna-quality-katia-costa-250x250.jpg",
-                      "/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg",
-                      "/images/clientes/aluno-quality-rubens-xavier-250x250.jpg",
-                      "/images/clientes/aluno-guilherme-borella-250x250.jpg"
-                    ][testimonialIndex]} alt="" loading="lazy" />
-                    <span><strong>{["Jorge Namba","Kátia Costa","Ana Paula Domingues","Rubens Xavier","Guilherme Borella"][testimonialIndex]}</strong><small>Aluno(a) Quality</small></span>
-                  </div>
-                </article>
-              )}
+              <article className="testimonial-card testimonial-active" aria-live="polite">
+                <div className="testimonial-stars" aria-label="Depoimento de aluno">★★★★★</div>
+                <p>“{testimonials[testimonialIndex].quote}”</p>
+                <div className="testimonial-person">
+                  <img src={testimonials[testimonialIndex].image} alt="" loading="lazy" />
+                  <span><strong>{testimonials[testimonialIndex].name}</strong><small>Aluno(a) Quality</small></span>
+                </div>
+              </article>
             </div>
             <div className="testimonial-controls">
-              <span className="testimonial-position">{String(testimonialIndex + 1).padStart(2,"0")} <i>/ 05</i></span>
+              <span className="testimonial-position">{String(testimonialIndex + 1).padStart(2,"0")} <i>/ {String(testimonials.length).padStart(2,"0")}</i></span>
               <div>
-                <Button variant="outline" size="icon" aria-label="Depoimento anterior" onClick={() => setTestimonialIndex((current) => (current + 4) % 5)}><ChevronLeft /></Button>
-                <Button variant="outline" size="icon" aria-label="Próximo depoimento" onClick={() => setTestimonialIndex((current) => (current + 1) % 5)}><ChevronRight /></Button>
+                <Button variant="outline" size="icon" aria-label="Depoimento anterior" onClick={() => setTestimonialIndex((current) => (current + testimonials.length - 1) % testimonials.length)}><ChevronLeft /></Button>
+                <Button variant="outline" size="icon" aria-label="Próximo depoimento" onClick={() => setTestimonialIndex((current) => (current + 1) % testimonials.length)}><ChevronRight /></Button>
               </div>
             </div>
           </div>
