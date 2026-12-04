@@ -1580,36 +1580,8 @@ body {
 .plans-section .plan-badge { top: -13px; }
 .plans-section .plan-footnote { margin-top: 30px; }
 
-.ambient-wash { position: relative; isolation: isolate; }
-.ambient-wash::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 100vw;
-  transform: translateX(-50%);
-  background:
-    linear-gradient(118deg, rgba(223,238,216,.56) 0%, rgba(247,250,244,.94) 38%, rgba(235,244,229,.68) 72%, rgba(250,252,248,.96) 100%);
-  pointer-events: none;
-}
-.ambient-wash-alt::before {
-  background:
-    linear-gradient(128deg, rgba(239,246,235,.98) 0%, rgba(226,239,220,.76) 34%, rgba(250,252,248,.96) 70%, rgba(235,244,229,.8) 100%);
-}
-.legacy-detail-section {
-  background:
-    linear-gradient(132deg, #edf5e9 0%, #fbfcf8 42%, #eaf3e6 100%);
-}
-.events-section {
-  background:
-    linear-gradient(118deg, #eef5ea 0%, #f9fbf7 48%, #eaf2e6 100%);
-}
-.section-muted {
-  background:
-    linear-gradient(132deg, #edf5e9 0%, #f7faf4 48%, #e9f2e5 100%);
-}
+.legacy-detail-section, .events-section { background: transparent; }
+.section-muted { background: var(--secondary); }
 
 @media (max-width: 900px) {
   .plans-section .section-heading { display: block; }
