@@ -1305,3 +1305,25 @@ body {
   .hero h1 { color: #17351d; }
   .hero-content > p { color: #435548; }
 }
+
+
+:root,
+.dark {
+  color-scheme: light;
+  --background: oklch(0.985 0.012 105);
+  --foreground: oklch(0.22 0.025 145);
+  --card: oklch(1 0 0 / 78%);
+  --primary: oklch(0.45 0.17 142);
+  --primary-foreground: oklch(0.99 0.004 110);
+  --secondary: oklch(0.955 0.025 135);
+  --muted-foreground: oklch(0.48 0.025 145);
+  --border: oklch(0.88 0.025 135);
+  --destructive: oklch(0.58 0.2 25);
+  --contact: oklch(0.45 0.17 142);
+  --overlay: oklch(0.99 0.01 105 / 88%);
+  --header-glass: oklch(0.99 0.01 105 / 82%);
+  --hero-gradient: linear-gradient(90deg, oklch(0.985 0.012 105 / 98%) 0%, oklch(0.985 0.012 105 / 93%) 31%, oklch(0.985 0.012 105 / 68%) 53%, oklch(0.985 0.012 105 / 8%) 88%);
+  --hero-bottom: linear-gradient(0deg, var(--background), transparent 30%);
+  --photo-gradient: linear-gradient(0deg, oklch(0.12 0.02 145 / 72%), transparent 72%);
+  --shadow-contact: 0 8px 28px oklch(0.24 0.08 145 / 20%);
+}
