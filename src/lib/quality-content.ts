@@ -49,7 +49,7 @@ export const eventPhotos = [
 }));
 
 export const nutritionPillars = [
-  { image: "educacao-alimentar-corpo-200x200.png", title: "Corpo em movimento", text: "Uma rotina de exercícios que desenvolve consciência corporal e prepara você para as atividades do dia a dia." },
-  { image: "alimentacao-saldavel-1-200x200.png", title: "Alimentação possível", text: "Escolhas alimentares adequadas ao seu organismo, à sua rotina e à energia que o treino exige." },
-  { image: "previnir-doenca-exercicios-academia-plamas-2-200x200.png", title: "Cuidado com a saúde", text: "Alimentação equilibrada e atividade física com orientação profissional para apoiar sua saúde e qualidade de vida." },
+  { image: "grupo-muleres-treino-funcional-academia-porto-alegre.jpg", title: "Corpo em movimento", text: "Uma rotina de exercícios que desenvolve consciência corporal e prepara você para as atividades do dia a dia." },
+  { image: "acompanhamento-nutricional-academia-porto-alegre.jpg", title: "Alimentação possível", text: "Escolhas alimentares adequadas ao seu organismo, à sua rotina e à energia que o treino exige." },
+  { image: "mulher-avaliacao-postural-academia-porto-alegre-1.jpg", title: "Cuidado com a saúde", text: "Alimentação equilibrada e atividade física com orientação profissional para apoiar sua saúde e qualidade de vida." },
 ];
