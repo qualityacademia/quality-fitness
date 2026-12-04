@@ -1888,36 +1888,54 @@ body {
 }
 
 
-/* Give the three integrated-care cards real photography from the Quality archive. */
+/* Integrated-care cards: preserve full source photos and give each card enough room. */
+.nutrition-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
 .nutrition-pillars article {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0;
+  display: grid;
+  grid-template-columns: minmax(150px, 38%) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 22px;
+  min-width: 0;
+  padding: 22px;
 }
 .nutrition-pillars img {
+  display: block;
   width: 100%;
-  height: 176px;
-  object-fit: cover;
+  height: auto;
+  max-height: 220px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   object-position: center;
-  border-radius: 12px;
-  margin-bottom: 18px;
+  border-radius: 10px;
+  background: transparent;
+  margin: 0;
+  grid-row: 1 / span 2;
 }
-.nutrition-pillars h3 { margin-top: 0; }
-.nutrition-pillars p { margin-top: 10px; }
+.nutrition-pillars h3 {
+  margin: 0;
+  line-height: 1.25;
+  overflow-wrap: normal;
+}
+.nutrition-pillars p {
+  margin: 9px 0 0;
+  line-height: 1.7;
+}
 @media (max-width: 700px) {
+  .nutrition-pillars { grid-template-columns: 1fr; gap: 14px; }
   .nutrition-pillars article {
-    display: grid;
-    grid-template-columns: 104px minmax(0,1fr);
+    grid-template-columns: 112px minmax(0,1fr);
     column-gap: 16px;
-    align-items: center;
+    padding: 16px;
   }
   .nutrition-pillars img {
-    grid-row: span 2;
-    width: 104px;
-    height: 104px;
-    margin: 0;
+    width: 112px;
+    max-height: 112px;
+    aspect-ratio: 1 / 1;
+    grid-row: 1 / span 2;
   }
-  .nutrition-pillars h3 { margin: 0; }
-  .nutrition-pillars p { margin-top: 7px; }
 }
