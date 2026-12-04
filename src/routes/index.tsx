@@ -409,8 +409,7 @@ function Index() {
           </div>
         </section>
 
-        <section className="section legacy-detail-section watermark-section">
-          <span className="section-watermark section-watermark--compact" aria-hidden="true">QUALITY</span>
+        <section className="section legacy-detail-section">
           <div className="content-width reveal">
             <div className="section-heading">
               <div><div className="eyebrow">ENTENDA NOSSA PROPOSTA</div><h2>MOVIMENTO COM <span>PROPÓSITO.</span></h2></div>
