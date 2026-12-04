@@ -289,7 +289,7 @@ function Index() {
           </div>
         </div>
 
-        <section id="sobre" className="section story-section content-width reveal ambient-wash">
+        <section id="sobre" className="section story-section content-width reveal">
           <div className="story-copy">
             <div className="eyebrow">UMA HISTÓRIA QUE COMEÇOU EM 1997</div>
             <h2>EXERCÍCIO É SOBRE <span>VIVER MELHOR.</span></h2>
@@ -353,7 +353,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="servicos" className="section services-section content-width reveal ambient-wash ambient-wash-alt">
+        <section id="servicos" className="section services-section content-width reveal">
           <div className="section-heading">
             <div><div className="eyebrow">CUIDADO EM CADA DETALHE</div><h2>UM OLHAR <span>COMPLETO.</span></h2></div>
             <p>Além do treino, a trajetória da Quality reúne serviços e experiências que ajudam a olhar para o corpo e para a saúde de forma integrada.</p>
@@ -503,7 +503,7 @@ function Index() {
           <p className="image-note">Registros e imagens de referência da Quality Fitness.</p>
         </section>
 
-        <section id="depoimentos" className="section testimonials-section content-width reveal ambient-wash">
+        <section id="depoimentos" className="section testimonials-section content-width reveal">
           <div className="section-heading">
             <div><div className="eyebrow">QUEM VIVE A QUALITY</div><h2>HISTÓRIAS DE <span>EVOLUÇÃO.</span></h2></div>
             <p>Uma comunidade construída com movimento, parceria e relações que vão muito além do treino.</p>
