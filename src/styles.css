@@ -1313,6 +1313,7 @@ body {
   --background: oklch(0.985 0.012 105);
   --foreground: oklch(0.22 0.025 145);
   --card: oklch(1 0 0 / 78%);
+  --photo-surface: oklch(1 0 0);
   --primary: oklch(0.45 0.17 142);
   --primary-foreground: oklch(0.99 0.004 110);
   --secondary: oklch(0.955 0.025 135);
@@ -1394,7 +1395,7 @@ body {
 .story-image-wrap > img { width: 100%; height: 480px; object-fit: cover; }
 .story-image-caption { position: absolute; left: 20px; bottom: 20px; display: flex; flex-direction: column; gap: 3px; padding: 14px 18px; border-radius: 14px; background: rgba(12,29,17,.78); color: white; backdrop-filter: blur(14px); }
 .story-image-caption span { color: rgba(255,255,255,.75); font-size: 11px; }
-.story-year { position: absolute; right: 18px; top: 18px; color: white; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+.story-year { position: absolute; right: 18px; top: 18px; color: var(--primary); font-size: 13px; font-weight: 800; letter-spacing: 0; text-shadow: none; }
 .method-section { padding-block: 100px; background: linear-gradient(130deg,#edf4e9,#f8faf5 55%,#e7f0e2); border-block: 1px solid rgba(0,110,4,.08); }
 .method-intro { display: flex; justify-content: space-between; align-items: end; gap: 50px; margin-bottom: 48px; }
 .method-intro > p { max-width: 420px; color: #59675c; font-size: 14px; line-height: 1.9; }
@@ -1493,6 +1494,7 @@ body {
 .legacy-detail-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
 .legacy-detail-card { overflow: hidden; border-radius: 22px; border: 1px solid rgba(0,110,4,.1); background: white; box-shadow: 0 14px 38px rgba(26,57,29,.055); }
 .legacy-detail-card img { width: 100%; height: 230px; object-fit: cover; }
+.legacy-detail-card:first-child img { object-fit: contain; background: var(--photo-surface); }
 .legacy-detail-card > div { padding: 25px; }
 .legacy-detail-card span { color: #27832c; font-size: 9px; font-weight: 800; letter-spacing: .09em; }
 .legacy-detail-card h3 { margin-top: 12px; color: #17351d; font-size: 23px; line-height: 1.2; }
@@ -1603,8 +1605,11 @@ body {
   height: 280px;
   padding: 18px;
   overflow: hidden;
-  background: linear-gradient(145deg, #f5f8f2, #eaf1e6);
+  background: var(--photo-surface);
 }
+.activity-card { background: var(--photo-surface); }
+.activity-image::after { display: none; }
+.activity-image img, .activity-card:hover img { filter: none; transform: none; }
 .activity-image img {
   display: block;
   width: 100%;
@@ -1673,14 +1678,46 @@ body {
 
 
 
-/* Revert the gallery to its original composition; only protect the group photo framing */
-#estrutura .gallery-photo:last-child img {
+/* Give the portrait its own vertical track instead of a shallow landscape slot. */
+#estrutura .gallery {
+  grid-template-columns: 1.4fr 1fr .85fr;
+  grid-template-rows: 430px;
+}
+#estrutura .gallery-main { grid-row: auto; }
+#estrutura .gallery-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: var(--photo-surface);
+}
+#estrutura .gallery-group::after { display: none; }
+#estrutura .gallery-group img {
+  flex: 1;
+  min-height: 0;
   object-fit: contain;
-  object-position: center top;
-  background: transparent;
+  object-position: center;
+  background: var(--photo-surface);
   transform: none;
 }
-#estrutura .gallery-photo:last-child:hover img { transform: none; }
+#estrutura .gallery-group > span {
+  position: static;
+  flex-shrink: 0;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 16px;
+  color: var(--foreground);
+}
+#estrutura .gallery-group > span svg { color: var(--primary); }
+#estrutura .gallery-group:hover img { transform: none; }
+@media (max-width: 900px) {
+  #estrutura .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 280px auto; }
+  #estrutura .gallery-main { grid-column: span 2; }
+  #estrutura .gallery-group img { flex: none; height: auto; aspect-ratio: 638 / 750; }
+}
+@media (max-width: 700px) {
+  #estrutura .gallery { grid-template-columns: 1fr; grid-template-rows: 260px 230px auto; }
+  #estrutura .gallery-main { grid-column: auto; }
+}
 
 /* Ana Karine portrait: remove the pale green panel and show the complete portrait */
 .story-image-wrap {

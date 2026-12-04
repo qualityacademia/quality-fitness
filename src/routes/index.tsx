@@ -138,6 +138,7 @@ function Index() {
   const [activity, setActivity] = useState<(typeof activities)[number] | null>(null);
   const [photo, setPhoto] = useState<{ image: string; title: string } | null>(null);
   const [testimonialIndex, setTestimonialIndex] = useState(0);
+  const activeTestimonial = testimonials[testimonialIndex] ?? testimonials[0];
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -493,7 +494,7 @@ function Index() {
             </Button>
             <Button
               variant="ghost"
-              className="gallery-photo"
+              className="gallery-photo gallery-group"
               onClick={() => setPhoto({ image: "/images/clientes/grupo-mulheres-academia-porto-alegre.jpg", title: "Alunas da Quality" })}
             >
               <img src="/images/clientes/grupo-mulheres-academia-porto-alegre.jpg" alt="Alunas reunidas na Quality Fitness" loading="lazy" />
@@ -512,10 +513,10 @@ function Index() {
             <div className="testimonials-grid">
               <article className="testimonial-card testimonial-active" aria-live="polite">
                 <div className="testimonial-stars" aria-label="Depoimento de aluno">★★★★★</div>
-                <p>“{testimonials[testimonialIndex].quote}”</p>
+                <p>“{activeTestimonial?.quote}”</p>
                 <div className="testimonial-person">
-                  <img src={testimonials[testimonialIndex].image} alt="" loading="lazy" />
-                  <span><strong>{testimonials[testimonialIndex].name}</strong><small>Aluno(a) Quality</small></span>
+                  <img src={activeTestimonial?.image} alt="" loading="lazy" />
+                  <span><strong>{activeTestimonial?.name}</strong><small>Aluno(a) Quality</small></span>
                 </div>
               </article>
             </div>

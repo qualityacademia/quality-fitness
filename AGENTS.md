@@ -34,3 +34,4 @@ use the editor.
 - Keep contact configuration and plan definitions in src/lib/fitness.ts; unknown prices remain under consultation to avoid publishing invented commercial data.
 - Use semantic OKLCH tokens and fitness Button variants for all page styling and actions to preserve the brand design system.
 - Store stock photos as Lovable asset pointers and label the gallery illustrative so reference photography is not represented as the actual facility.
+- Keep white-backed cutout photos on a matching photo-surface token without overlays, and give portrait gallery photos a vertical track with separate captions to preserve their framing.
