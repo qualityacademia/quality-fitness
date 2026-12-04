@@ -1477,3 +1477,44 @@ body {
 .legacy-services-grid p { color: #657267; font-size: 12px; line-height: 1.85; margin-top: 10px; }
 @media (max-width: 900px) { .legacy-services-grid { grid-template-columns: repeat(2,1fr); } }
 @media (max-width: 700px) { .services-section { padding-block: 72px; } .legacy-services-grid { grid-template-columns: 1fr; } }
+
+
+/* Final refinements: hero clearance and full legacy storytelling */
+.hero-content { padding-top: 132px; }
+@media (min-width: 1500px) { .hero-content { padding-top: 145px; } }
+@media (max-width: 700px) {
+  .hero-content { padding-top: 96px; }
+  .hero .eyebrow { max-width: 330px; line-height: 1.7; }
+}
+@media (max-width: 900px) {
+  .desktop-nav { gap: 9px; font-size: 9px; }
+}
+.legacy-detail-section { padding-block: 100px; background: linear-gradient(145deg,#f4f8f1,#fff 52%,#eef5eb); }
+.legacy-detail-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.legacy-detail-card { overflow: hidden; border-radius: 22px; border: 1px solid rgba(0,110,4,.1); background: white; box-shadow: 0 14px 38px rgba(26,57,29,.055); }
+.legacy-detail-card img { width: 100%; height: 230px; object-fit: cover; }
+.legacy-detail-card > div { padding: 25px; }
+.legacy-detail-card span { color: #27832c; font-size: 9px; font-weight: 800; letter-spacing: .09em; }
+.legacy-detail-card h3 { margin-top: 12px; color: #17351d; font-size: 23px; line-height: 1.2; }
+.legacy-detail-card p { margin-top: 13px; color: #657267; font-size: 12px; line-height: 1.85; }
+.benefits-panel { display: grid; grid-template-columns: .85fr 1.15fr; gap: 45px; align-items: start; margin-top: 26px; padding: 34px; border-radius: 22px; background: #17351d; color: white; }
+.benefits-panel h3 { margin-top: 12px; font-size: clamp(24px,3vw,36px); line-height: 1.15; }
+.benefits-panel .eyebrow { color: #b8e7a5; }
+.benefits-panel ul { display: grid; grid-template-columns: 1fr 1fr; gap: 15px 24px; list-style: none; padding: 0; margin: 0; }
+.benefits-panel li { position: relative; padding-left: 19px; color: rgba(255,255,255,.82); font-size: 12px; line-height: 1.7; }
+.benefits-panel li::before { content: "✓"; position: absolute; left: 0; color: #a6e68c; font-weight: 800; }
+.testimonials-grid { grid-template-columns: repeat(3,1fr); }
+@media (max-width: 900px) {
+  .legacy-detail-grid { grid-template-columns: 1fr 1fr; }
+  .legacy-detail-card:last-child { grid-column: span 2; }
+  .benefits-panel { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 700px) {
+  .legacy-detail-section { padding-block: 72px; }
+  .legacy-detail-grid { grid-template-columns: 1fr; }
+  .legacy-detail-card:last-child { grid-column: auto; }
+  .legacy-detail-card img { height: 210px; }
+  .benefits-panel { padding: 25px 21px; }
+  .benefits-panel ul { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+}
