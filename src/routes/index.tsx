@@ -137,6 +137,10 @@ function Index() {
   const activeEvent = eventPhotos[eventIndex];
   const activeTestimonial = testimonials[testimonialIndex] ?? testimonials[0];
   useEffect(() => {
+    testimonials.forEach((testimonial) => {
+      const image = new Image();
+      image.src = testimonial.image;
+    });
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -154,7 +158,7 @@ function Index() {
 
   const contact = (message = "Olá! Quero agendar uma aula experimental na Quality Fitness.") => {
     const url = whatsappLink(business.whatsapp, message);
-    if (url) window.open(url, "_blank", "noopener,noreferrer");
+    if (url) window.location.assign(url);
     else setContactOpen(true);
   };
 
@@ -170,17 +174,30 @@ function Index() {
               </a>
             ))}
           </nav>
-          <Button variant="ghost" size="icon" className="header-social-facebook" asChild>
-            <a
-              href="https://www.facebook.com/Qualitypoa/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook da Quality Fitness"
-              title="Facebook da Quality Fitness"
-            >
-              <Facebook />
-            </a>
-          </Button>
+          <div className="header-socials" aria-label="Redes sociais da Quality Fitness">
+            <Button variant="ghost" size="icon" className="header-social-facebook" asChild>
+              <a
+                href="https://www.facebook.com/Qualitypoa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook da Quality Fitness"
+                title="Facebook da Quality Fitness"
+              >
+                <Facebook />
+              </a>
+            </Button>
+            <Button variant="ghost" size="icon" className="header-social-instagram" asChild>
+              <a
+                href={business.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Quality Fitness"
+                title="Instagram da Quality Fitness"
+              >
+                <Instagram />
+              </a>
+            </Button>
+          </div>
           <Button variant="fitness" className="header-cta" onClick={() => contact()}>
             Agendar aula experimental <ArrowUpRight />
           </Button>
@@ -307,7 +324,7 @@ function Index() {
 
         <section className="section founder-section content-width reveal">
           <figure className="founder-photo">
-            <img src="/images/clientes/ana-karine-academia-quality-fitness-treino-funcional.jpg" alt="Ana Karine acompanhando o treinamento na Quality Fitness" loading="lazy" />
+            <img src="/images/clientes/ana-karine-academia-quality-fitness-treino-funcional-bg.png" alt="Ana Karine acompanhando o treinamento na Quality Fitness" loading="lazy" />
             <figcaption>Ana Karine · movimento, disciplina e cuidado.</figcaption>
           </figure>
           <div>
@@ -535,7 +552,7 @@ function Index() {
                 <p>“{activeTestimonial?.quote}”</p>
                 <Button variant="link" className="full-testimonial-link" onClick={() => activeTestimonial && setFullTestimonial(activeTestimonial)}>Ler relato completo <ArrowUpRight /></Button>
                 <div className="testimonial-person">
-                  <img src={activeTestimonial?.image} alt="" loading="lazy" />
+                  <img key={activeTestimonial?.image} src={activeTestimonial?.image} alt="" loading="eager" decoding="sync" fetchPriority="high" />
                   <span><strong>{activeTestimonial?.name}</strong><small>Aluno(a) Quality</small></span>
                 </div>
               </article>
@@ -622,15 +639,16 @@ function Index() {
               </h2>
               <p className="visit-intro">Estamos na Zona Norte de Porto Alegre. Fale com nossa equipe e agende sua visita.</p>
               <div className="hours-list">
-                <div>
-                  <span>
-                    <Clock3 size={16} /> Atendimento
-                  </span>
-                  <span>
-                    {business.appointmentBased ? "Mediante agendamento" : "Consulte os horários"}
-                  </span>
-                </div>
-                <p>Consulte os dias e horários disponíveis com nossa equipe pelo WhatsApp.</p>
+                <div className="hours-heading"><span><Clock3 size={16} /> Horário de funcionamento</span></div>
+                <dl className="hours-schedule">
+                  <div><dt>Segunda-feira</dt><dd>06:30–13:00 · 14:00–21:00</dd></div>
+                  <div><dt>Terça-feira</dt><dd>06:30–13:00 · 14:00–21:00</dd></div>
+                  <div><dt>Quarta-feira</dt><dd>06:30–13:00 · 14:00–21:00</dd></div>
+                  <div><dt>Quinta-feira</dt><dd>06:30–13:00 · 14:00–21:00</dd></div>
+                  <div><dt>Sexta-feira</dt><dd>06:30–13:00 · 14:00–21:00</dd></div>
+                  <div><dt>Sábado</dt><dd>08:00–12:00</dd></div>
+                  <div><dt>Domingo</dt><dd>Fechado</dd></div>
+                </dl>
               </div>
               <Button variant="fitness" size="lg" onClick={() => contact("Olá! Quero conhecer a Quality Fitness e saber sobre o free pass de 5 dias.")}>
                 Quero conhecer a academia <ArrowUpRight />
