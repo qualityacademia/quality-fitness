@@ -110,12 +110,13 @@ const activities = [
 function Logo() {
   return (
     <a href="#inicio" className="brand" aria-label="Quality Fitness, início">
-      <span className="brand-mark">
-        Q<span />
-      </span>
-      <span className="brand-name">
-        QUALITY<span>FITNESS</span>
-      </span>
+      <img
+        className="brand-logo"
+        src="/images/clientes/logo-quality-250x250.png"
+        alt="Quality Fitness"
+        width={52}
+        height={52}
+      />
     </a>
   );
 }
