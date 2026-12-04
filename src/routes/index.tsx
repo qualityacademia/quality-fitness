@@ -262,7 +262,7 @@ function Index() {
               <Button variant="fitness" size="lg" onClick={() => contact("Olá! Quero saber como funciona o free pass de 5 dias da Quality Fitness.")}>
                 Quero meu free pass <ArrowUpRight />
               </Button>
-              <Button variant="fitnessOutline" size="lg" asChild>
+              <Button variant="fitnessOutline" size="lg" className="hero-plans-button" asChild>
                 <a href="#planos">
                   Conhecer planos <ArrowRight />
                 </a>
