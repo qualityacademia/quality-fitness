@@ -289,8 +289,7 @@ function Index() {
           </div>
         </div>
 
-        <section id="sobre" className="section story-section content-width reveal ambient-wash watermark-section">
-          <span className="section-watermark section-watermark--wide" aria-hidden="true">QUALITY</span>
+        <section id="sobre" className="section story-section content-width reveal ambient-wash">
           <div className="story-copy">
             <div className="eyebrow">UMA HISTÓRIA QUE COMEÇOU EM 1997</div>
             <h2>EXERCÍCIO É SOBRE <span>VIVER MELHOR.</span></h2>
@@ -308,8 +307,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="diferenciais" className="section content-width reveal watermark-section">
-          <span className="section-watermark section-watermark--compact" aria-hidden="true">QUALITY</span>
+        <section id="diferenciais" className="section content-width reveal">
           <div className="section-heading">
             <div>
               <div className="eyebrow">NOSSO JEITO DE CUIDAR</div>
@@ -337,8 +335,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="metodo" className="section method-section watermark-section">
-          <span className="section-watermark section-watermark--offset" aria-hidden="true">QUALITY</span>
+        <section id="metodo" className="section method-section">
           <div className="content-width reveal">
             <div className="method-intro">
               <div>
@@ -371,8 +368,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="modalidades" className="section section-muted watermark-section">
-          <span className="section-watermark section-watermark--wide" aria-hidden="true">QUALITY</span>
+        <section id="modalidades" className="section section-muted">
           <div className="content-width reveal">
             <div className="section-heading">
               <div>
@@ -465,8 +461,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="estrutura" className="section content-width reveal watermark-section">
-          <span className="section-watermark section-watermark--offset" aria-hidden="true">QUALITY</span>
+        <section id="estrutura" className="section content-width reveal">
           <div className="section-heading">
             <div>
               <div className="eyebrow">MAIS DE DUAS DÉCADAS DE EXPERIÊNCIA</div>
@@ -509,8 +504,7 @@ function Index() {
           <p className="image-note">Registros e imagens de referência da Quality Fitness.</p>
         </section>
 
-        <section id="depoimentos" className="section testimonials-section content-width reveal ambient-wash watermark-section">
-          <span className="section-watermark section-watermark--wide" aria-hidden="true">QUALITY</span>
+        <section id="depoimentos" className="section testimonials-section content-width reveal ambient-wash">
           <div className="section-heading">
             <div><div className="eyebrow">QUEM VIVE A QUALITY</div><h2>HISTÓRIAS DE <span>EVOLUÇÃO.</span></h2></div>
             <p>Uma comunidade construída com movimento, parceria e relações que vão muito além do treino.</p>
@@ -536,8 +530,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="eventos" className="section events-section watermark-section">
-          <span className="section-watermark section-watermark--compact" aria-hidden="true">QUALITY</span>
+        <section id="eventos" className="section events-section">
           <div className="content-width reveal">
             <div className="section-heading">
               <div><div className="eyebrow">CONEXÃO QUE ACONTECE DENTRO E FORA DO TREINO</div><h2>MUITO ALÉM DA <span>ACADEMIA.</span></h2></div>
@@ -551,8 +544,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="planos" className="section section-muted plans-section watermark-section">
-          <span className="section-watermark section-watermark--offset" aria-hidden="true">QUALITY</span>
+        <section id="planos" className="section section-muted plans-section">
           <div className="content-width reveal">
             <div className="section-heading">
               <div><div className="eyebrow">MODALIDADES E PROGRAMAS</div><h2>SEU OBJETIVO. <span>NOSSO ACOMPANHAMENTO.</span></h2></div>
