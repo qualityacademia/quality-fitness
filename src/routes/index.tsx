@@ -4,6 +4,8 @@ import {
   ArrowUpRight,
   ArrowRight,
   ArrowDown,
+  ChevronLeft,
+  ChevronRight,
   Dumbbell,
   Users,
   Snowflake,
@@ -21,9 +23,6 @@ import {
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { business, plans, whatsappLink } from "@/lib/fitness";
-import gym from "@/assets/gym.jpg.asset.json";
-import strength from "@/assets/strength.jpg.asset.json";
-import functional from "@/assets/functional.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -85,7 +84,7 @@ const activities = [
   {
     title: "Treinamento funcional",
     category: "MOVIMENTO PARA A VIDA",
-    image: "/images/clientes/treinamento-funcional-personalizado-academia-quality-porto-alegre.jpg",
+    image: "/images/clientes/grupo-pessoas-funcional-personalizado-porto-alegre-1.jpg",
     icon: Activity,
     description: "Exercícios baseados nos movimentos do dia a dia, com foco em mobilidade, força, equilíbrio e condicionamento.",
     detail:
@@ -94,7 +93,7 @@ const activities = [
   {
     title: "Programa de emagrecimento",
     category: "PROGRAMA DE 12 SEMANAS",
-    image: "/images/clientes/mulher-programa-emagrecimento-academia-quality-1.png",
+    image: "/images/clientes/homem-programa-emagrecimento-academia-porto-alegre.jpg",
     icon: Zap,
     description: "Uma proposta que une exercício, avaliação e orientação para construir hábitos mais saudáveis.",
     detail:
@@ -103,7 +102,7 @@ const activities = [
   {
     title: "Acompanhamento nutricional",
     category: "ALIMENTAÇÃO E SAÚDE",
-    image: "/images/clientes/acompanhamento-nutricional-academia-porto-alegre.jpg",
+    image: "/images/clientes/mulher-funcional-personalizado-academia-lindoia-1.jpg",
     icon: Users,
     description: "Orientação nutricional alinhada ao seu treino, seus hábitos e seus objetivos.",
     detail:
@@ -130,6 +129,7 @@ function Index() {
   const [contactOpen, setContactOpen] = useState(false);
   const [activity, setActivity] = useState<(typeof activities)[number] | null>(null);
   const [photo, setPhoto] = useState<{ image: string; title: string } | null>(null);
+  const [testimonialIndex, setTestimonialIndex] = useState(0);
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -270,7 +270,7 @@ function Index() {
           </div>
         </div>
 
-        <section id="sobre" className="section story-section content-width reveal">
+        <section id="sobre" className="section story-section content-width reveal ambient-wash">
           <div className="story-copy">
             <div className="eyebrow">UMA HISTÓRIA QUE COMEÇOU EM 1997</div>
             <h2>EXERCÍCIO É SOBRE <span>VIVER MELHOR.</span></h2>
@@ -334,7 +334,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="servicos" className="section services-section content-width reveal">
+        <section id="servicos" className="section services-section content-width reveal ambient-wash ambient-wash-alt">
           <div className="section-heading">
             <div><div className="eyebrow">CUIDADO EM CADA DETALHE</div><h2>UM OLHAR <span>COMPLETO.</span></h2></div>
             <p>Além do treino, a trajetória da Quality reúne serviços e experiências que ajudam a olhar para o corpo e para a saúde de forma integrada.</p>
@@ -343,7 +343,7 @@ function Index() {
             <article><span>01</span><h3>Avaliação física</h3><p>Um ponto de partida para conhecer medidas, composição corporal e informações importantes para orientar o planejamento.</p></article>
             <article><span>02</span><h3>Avaliação postural</h3><p>Um olhar sobre postura, desequilíbrios e padrões de movimento para orientar um treino mais consciente.</p></article>
             <article><span>03</span><h3>Grupo de corrida</h3><p>Treinos pensados para diferentes níveis de prática, com orientação e incentivo para evoluir com segurança.</p></article>
-            <article><span>04</span><h3>Treinão e aulas coletivas</h3><p>Atividades em grupo que trazem variedade, energia e convivência para a rotina de exercícios.</p></article>
+            <article><span>04</span><h3>Treinão semanal</h3><p>Circuitos intervalados de alta intensidade, com duração curta e proposta dinâmica. A atividade semanal combina treino funcional, aula coletiva e uma competição saudável para renovar a motivação.</p></article>
           </div>
         </section>
 
@@ -445,75 +445,74 @@ function Index() {
             <Button
               variant="ghost"
               className="gallery-photo gallery-main"
-              onClick={() => setPhoto({ image: gym.url, title: "Sala de musculação" })}
+              onClick={() => setPhoto({ image: "/images/clientes/academia-quality-fistness-porto-alegre.jpg", title: "Espaço Quality Fitness" })}
             >
-              <img src={gym.url} alt="Sala de musculação equipada" loading="lazy" />
-              <span>
-                Sala de musculação
-                <MoveUpRight />
-              </span>
+              <img src="/images/clientes/academia-quality-fistness-porto-alegre.jpg" alt="Espaço interno da Quality Fitness" loading="lazy" />
+              <span>Espaço Quality Fitness <MoveUpRight /></span>
             </Button>
             <Button
               variant="ghost"
               className="gallery-photo"
-              onClick={() => setPhoto({ image: strength.url, title: "Área de pesos livres" })}
+              onClick={() => setPhoto({ image: "/images/clientes/equipamentos-academia-funcional-porto-alegre-1.jpg", title: "Equipamentos de treinamento" })}
             >
-              <img src={strength.url} alt="Treino na área de pesos livres" loading="lazy" />
-              <span>
-                Área de pesos livres
-                <MoveUpRight />
-              </span>
+              <img src="/images/clientes/equipamentos-academia-funcional-porto-alegre-1.jpg" alt="Equipamentos utilizados nos treinos da Quality" loading="lazy" />
+              <span>Equipamentos de treino <MoveUpRight /></span>
             </Button>
             <Button
               variant="ghost"
               className="gallery-photo"
-              onClick={() => setPhoto({ image: functional.url, title: "Espaço de treinamento" })}
+              onClick={() => setPhoto({ image: "/images/clientes/grupo-pessoas-academia-treino-funcional-porto-alegre.jpg", title: "Treinamento em grupo" })}
             >
-              <img
-                src={functional.url}
-                alt="Espaço de treinamento e condicionamento"
-                loading="lazy"
-              />
-              <span>
-                Treinamento & condicionamento
-                <MoveUpRight />
-              </span>
+              <img src="/images/clientes/grupo-pessoas-academia-treino-funcional-porto-alegre.jpg" alt="Alunos em atividade funcional na Quality" loading="lazy" />
+              <span>Movimento em grupo <MoveUpRight /></span>
             </Button>
           </div>
           <p className="image-note">Registros e imagens de referência da Quality Fitness.</p>
         </section>
 
-        <section id="depoimentos" className="section testimonials-section content-width reveal">
+        <section id="depoimentos" className="section testimonials-section content-width reveal ambient-wash">
           <div className="section-heading">
             <div><div className="eyebrow">QUEM VIVE A QUALITY</div><h2>HISTÓRIAS DE <span>EVOLUÇÃO.</span></h2></div>
             <p>Uma comunidade construída com movimento, parceria e relações que vão muito além do treino.</p>
           </div>
-          <div className="testimonials-grid">
-            <article className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>Jorge conta que a atividade física faz parte da sua rotina há décadas e destaca o compromisso dos profissionais, as amizades e o incentivo mútuo entre os alunos.</p>
-              <div className="testimonial-person"><img src="/images/clientes/aluno-jorge-namba-250x250.jpg" alt="" loading="lazy" /><span><strong>Jorge Namba</strong><small>Aluno Quality</small></span></div>
-            </article>
-            <article className="testimonial-card testimonial-featured">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>Kátia destaca o ambiente acolhedor e a equipe qualificada, que a recebe com atenção e preocupação genuína com seu bem-estar.</p>
-              <div className="testimonial-person"><img src="/images/clientes/aluna-quality-katia-costa-250x250.jpg" alt="" loading="lazy" /><span><strong>Kátia Costa</strong><small>Aluna Quality</small></span></div>
-            </article>
-            <article className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>Ana Paula compartilha que mudou sua relação com a academia: encontrou um ambiente agradável, professores competentes e uma equipe que a motiva.</p>
-              <div className="testimonial-person"><img src="/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg" alt="" loading="lazy" /><span><strong>Ana Paula Domingues</strong><small>Aluna Quality</small></span></div>
-            </article>
-            <article className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>Rubens frequenta a Quality há mais de duas décadas e destaca o cuidado com a saúde, as amizades e o ambiente alegre e relaxante.</p>
-              <div className="testimonial-person"><img src="/images/clientes/aluno-quality-rubens-xavier-250x250.jpg" alt="" loading="lazy" /><span><strong>Rubens Xavier</strong><small>Aluno Quality</small></span></div>
-            </article>
-            <article className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>Para Guilherme, a Quality é muito mais que uma academia: é um estilo de vida.</p>
-              <div className="testimonial-person"><img src="/images/clientes/aluno-guilherme-borella-250x250.jpg" alt="" loading="lazy" /><span><strong>Guilherme Borella</strong><small>Aluno Quality</small></span></div>
-            </article>
+          <div className="testimonial-carousel" aria-label="Depoimentos de alunos">
+            <div className="testimonials-grid">
+              {[
+                { name: "Jorge Namba", image: "/images/clientes/aluno-jorge-namba-250x250.jpg", quote: "O exercício físico sempre fez parte da minha vida. Na Quality encontro profissionais comprometidos, parceiros e preocupados com o desempenho dos alunos. Com a convivência, os colegas tornam-se amigos." },
+                { name: "Kátia Costa", image: "/images/clientes/aluna-quality-katia-costa-250x250.jpg", quote: "Uma das razões que me motivam a sair do trabalho direto para a academia é o ambiente acolhedor, cercada por uma equipe qualificada e preocupada com o nosso bem-estar." },
+                { name: "Ana Paula Domingues", image: "/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg", quote: "Nunca fui muito fã de exercícios, mas o ambiente agradável, os professores competentes e a direção focada na satisfação dos alunos mudaram minha opinião. Hoje minhas horas na academia são felizes." },
+                { name: "Rubens Xavier", image: "/images/clientes/aluno-quality-rubens-xavier-250x250.jpg", quote: "Frequento a academia há 22 anos. Aqui encontro cuidado com minha saúde, amizade e um ambiente alegre e relaxante." },
+                { name: "Guilherme Borella", image: "/images/clientes/aluno-guilherme-borella-250x250.jpg", quote: "Muito mais que uma academia, a Quality para mim é um estilo de vida." },
+              ][testimonialIndex] && (
+                <article className="testimonial-card testimonial-active" aria-live="polite">
+                  <div className="testimonial-stars" aria-label="Depoimento de aluno">★★★★★</div>
+                  <p>“{[
+                    "O exercício físico sempre fez parte da minha vida. Na Quality encontro profissionais comprometidos, parceiros e preocupados com o desempenho dos alunos. Com a convivência, os colegas tornam-se amigos.",
+                    "Uma das razões que me motivam a sair do trabalho direto para a academia é o ambiente acolhedor, cercada por uma equipe qualificada e preocupada com o nosso bem-estar.",
+                    "Nunca fui muito fã de exercícios, mas o ambiente agradável, os professores competentes e a direção focada na satisfação dos alunos mudaram minha opinião. Hoje minhas horas na academia são felizes.",
+                    "Frequento a academia há 22 anos. Aqui encontro cuidado com minha saúde, amizade e um ambiente alegre e relaxante.",
+                    "Muito mais que uma academia, a Quality para mim é um estilo de vida."
+                  ][testimonialIndex]}”</p>
+                  <div className="testimonial-person">
+                    <img src={[
+                      "/images/clientes/aluno-jorge-namba-250x250.jpg",
+                      "/images/clientes/aluna-quality-katia-costa-250x250.jpg",
+                      "/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg",
+                      "/images/clientes/aluno-quality-rubens-xavier-250x250.jpg",
+                      "/images/clientes/aluno-guilherme-borella-250x250.jpg"
+                    ][testimonialIndex]} alt="" loading="lazy" />
+                    <span><strong>{["Jorge Namba","Kátia Costa","Ana Paula Domingues","Rubens Xavier","Guilherme Borella"][testimonialIndex]}</strong><small>Aluno(a) Quality</small></span>
+                  </div>
+                </article>
+              )}
+            </div>
+            <div className="testimonial-controls">
+              <span className="testimonial-position">{String(testimonialIndex + 1).padStart(2,"0")} <i>/ 05</i></span>
+              <div>
+                <Button variant="outline" size="icon" aria-label="Depoimento anterior" onClick={() => setTestimonialIndex((current) => (current + 4) % 5)}><ChevronLeft /></Button>
+                <Button variant="outline" size="icon" aria-label="Próximo depoimento" onClick={() => setTestimonialIndex((current) => (current + 1) % 5)}><ChevronRight /></Button>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -531,59 +530,34 @@ function Index() {
           </div>
         </section>
 
-        <section id="planos" className="section section-muted">
+        <section id="planos" className="section section-muted plans-section">
           <div className="content-width reveal">
-            <div className="section-heading heading-centered">
-              <div className="eyebrow">O PRÓXIMO PASSO É SEU</div>
-              <h2>
-                COMECE COM UM <span>FREE PASS.</span>
-              </h2>
-              <p>Experimente a Quality por 5 dias e converse com nossa equipe sobre o programa ideal para você.</p>
+            <div className="section-heading">
+              <div><div className="eyebrow">UM PLANO QUE FAZ SENTIDO PARA VOCÊ</div><h2>SEU OBJETIVO. <span>NOSSO ACOMPANHAMENTO.</span></h2></div>
+              <p>Na Quality, a proposta é entender sua rotina e seus objetivos antes de indicar o melhor caminho. Consulte modalidades, planos e mensalidades diretamente com a equipe.</p>
             </div>
             <div className="plans-grid">
-              {plans.map((plan) => (
-                <article
-                  className={`plan-card ${plan.featured ? "plan-featured" : ""}`}
-                  key={plan.name}
-                >
-                  {plan.featured && (
-                    <div className="plan-badge">
-                      <Zap size={14} /> MAIS ESCOLHIDO
-                    </div>
-                  )}
-                  <span className="small-label">{plan.label}</span>
-                  <h3>{plan.name}</h3>
-                  <div className="plan-price">
-                    Vamos conversar<span>Consulte valores e condições</span>
-                  </div>
-                  <ul>
-                    {plan.features.map((feature) => (
-                      <li key={feature}>
-                        <Check size={17} />
-                        {feature}
-                      </li>
-                    ))}
-                  </ul>
-                  <Button
-                    variant={plan.featured ? "fitness" : "fitnessOutline"}
-                    size="lg"
-                    className="w-full"
-                    onClick={() => contact(`Olá! Tenho interesse no Plano ${plan.name}`)}
-                  >
-                    Quero o plano {plan.name.toLowerCase()} <ArrowUpRight />
-                  </Button>
-                </article>
-              ))}
+              <article className="plan-card">
+                <span className="small-label">TREINO PERSONALIZADO</span>
+                <h3>Treinamento funcional</h3>
+                <p className="plan-description">Uma rotina individualizada, construída a partir da sua avaliação, do seu histórico e das suas metas.</p>
+                <Button variant="fitnessOutline" size="lg" className="w-full" onClick={() => contact("Olá! Quero conhecer os planos de treinamento funcional personalizado.")}>Consultar planos <ArrowUpRight /></Button>
+              </article>
+              <article className="plan-card plan-featured">
+                <div className="plan-badge"><Zap size={14} /> PROGRAMA DE 12 SEMANAS</div>
+                <span className="small-label">EMAGRECIMENTO COM SAÚDE</span>
+                <h3>Programa de emagrecimento</h3>
+                <p className="plan-description">Avaliação física, treino e orientação nutricional articulados para apoiar uma mudança saudável e consistente.</p>
+                <Button variant="fitness" size="lg" className="w-full" onClick={() => contact("Olá! Quero saber mais sobre o programa de emagrecimento de 12 semanas.")}>Conhecer o programa <ArrowUpRight /></Button>
+              </article>
+              <article className="plan-card">
+                <span className="small-label">CUIDADO INTEGRADO</span>
+                <h3>Treino + nutrição</h3>
+                <p className="plan-description">Acompanhamento nutricional alinhado aos exercícios, aos seus hábitos e às necessidades do seu organismo.</p>
+                <Button variant="fitnessOutline" size="lg" className="w-full" onClick={() => contact("Olá! Quero consultar as opções de acompanhamento nutricional e treinamento.")}>Consultar opções <ArrowUpRight /></Button>
+              </article>
             </div>
-            <div className="plan-footnote">
-              <MessageCircle size={16} /> Ainda está em dúvida?{" "}
-              <Button
-                variant="link"
-                onClick={() => contact("Olá! Preciso de ajuda para escolher meu plano.")}
-              >
-                Fale com a nossa equipe <ArrowRight />
-              </Button>
-            </div>
+            <div className="plan-footnote"><MessageCircle size={16} /> Quer experimentar antes de decidir? <Button variant="link" onClick={() => contact("Olá! Quero agendar meu free pass de 5 dias.")}>Conheça o free pass de 5 dias <ArrowRight /></Button></div>
           </div>
         </section>
 
