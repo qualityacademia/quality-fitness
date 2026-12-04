@@ -329,6 +329,19 @@ function Index() {
           </div>
         </section>
 
+        <section className="section services-section content-width reveal">
+          <div className="section-heading">
+            <div><div className="eyebrow">CUIDADO EM CADA DETALHE</div><h2>UM OLHAR <span>COMPLETO.</span></h2></div>
+            <p>Além do treino, a trajetória da Quality reúne serviços e experiências que ajudam a olhar para o corpo e para a saúde de forma integrada.</p>
+          </div>
+          <div className="legacy-services-grid">
+            <article><span>01</span><h3>Avaliação física</h3><p>Um ponto de partida para conhecer medidas, composição corporal e informações importantes para orientar o planejamento.</p></article>
+            <article><span>02</span><h3>Avaliação postural</h3><p>Um olhar sobre postura, desequilíbrios e padrões de movimento para orientar um treino mais consciente.</p></article>
+            <article><span>03</span><h3>Grupo de corrida</h3><p>Treinos pensados para diferentes níveis de prática, com orientação e incentivo para evoluir com segurança.</p></article>
+            <article><span>04</span><h3>Treinão e aulas coletivas</h3><p>Atividades em grupo que trazem variedade, energia e convivência para a rotina de exercícios.</p></article>
+          </div>
+        </section>
+
         <section id="modalidades" className="section section-muted">
           <div className="content-width reveal">
             <div className="section-heading">
