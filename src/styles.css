@@ -1327,3 +1327,9 @@ body {
   --photo-gradient: linear-gradient(0deg, oklch(0.12 0.02 145 / 72%), transparent 72%);
   --shadow-contact: 0 8px 28px oklch(0.24 0.08 145 / 20%);
 }
+
+
+/* Official Quality Fitness logo */
+.brand { display: inline-flex; align-items: center; min-width: 0; }
+.brand-logo { display: block; width: 52px; height: 52px; object-fit: contain; }
+@media (max-width: 600px) { .brand-logo { width: 46px; height: 46px; } }
