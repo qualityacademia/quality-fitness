@@ -51,8 +51,10 @@ const navigation = [
   ["Início", "inicio"],
   ["Sobre", "sobre"],
   ["Método", "metodo"],
-  ["Modalidades", "modalidades"],
-  ["Histórias", "depoimentos"],
+  ["Serviços", "servicos"],
+  ["Estrutura", "estrutura"],
+  ["Depoimentos", "depoimentos"],
+  ["Eventos", "eventos"],
   ["Planos", "planos"],
   ["Contato", "localizacao"],
 ];
@@ -274,6 +276,8 @@ function Index() {
             <p>A Quality Fitness nasceu em 1997 como um studio de treinamento personalizado, com uma ideia que continua no centro de tudo: olhar para cada pessoa de forma única e ajudar a construir uma relação mais saudável com o movimento.</p>
             <p>Ao longo dessa trajetória, aprendemos que o desafio nem sempre é saber o que fazer — muitas vezes, é encontrar motivação, orientação e um ambiente acolhedor para seguir em frente. Por isso, nossos programas respeitam a individualidade e acompanham cada etapa da evolução.</p>
             <p>Mais do que oferecer exercícios, queremos fazer parte de uma mudança possível, consistente e que faça sentido na vida real.</p>
+            <p>Ana Karine, fundadora da Quality, cresceu cercada pelo esporte. Inspirada pela trajetória do pai como preparador físico, encontrou na natação uma paixão: foi recordista gaúcha e campeã sul-americana master. A disciplina e a determinação aprendidas no esporte ajudaram a moldar a visão que deu origem à Quality.</p>
+            <p>Graduada em Educação Física e especialista em Medicina do Esporte pela UFRGS, Ana decidiu em 1997 levar sua experiência a mais pessoas. Seu propósito: mostrar que o exercício pode transformar vidas, inclusive de quem nunca se identificou com academias ou atividades físicas.</p>
             <div className="story-signature"><strong>Quality Fitness</strong><span>Movimento, saúde e cuidado desde 1997.</span></div>
           </div>
           <div className="story-image-wrap">
@@ -329,7 +333,7 @@ function Index() {
           </div>
         </section>
 
-        <section className="section services-section content-width reveal">
+        <section id="servicos" className="section services-section content-width reveal">
           <div className="section-heading">
             <div><div className="eyebrow">CUIDADO EM CADA DETALHE</div><h2>UM OLHAR <span>COMPLETO.</span></h2></div>
             <p>Além do treino, a trajetória da Quality reúne serviços e experiências que ajudam a olhar para o corpo e para a saúde de forma integrada.</p>
@@ -379,6 +383,45 @@ function Index() {
                   </div>
                 </article>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="section legacy-detail-section">
+          <div className="content-width reveal">
+            <div className="section-heading">
+              <div><div className="eyebrow">ENTENDA NOSSA PROPOSTA</div><h2>MOVIMENTO COM <span>PROPÓSITO.</span></h2></div>
+              <p>O conteúdo que sempre fez parte da Quality, agora apresentado com uma linguagem mais clara e a identidade visual renovada.</p>
+            </div>
+            <div className="legacy-detail-grid">
+              <article className="legacy-detail-card">
+                <img src="/images/clientes/treinamento-funcional-personalizado-academia-quality-porto-alegre.jpg" alt="Treinamento funcional personalizado" loading="lazy" />
+                <div><span>01 · TREINAMENTO FUNCIONAL</span><h3>Preparar o corpo para a vida.</h3>
+                <p>O treinamento funcional utiliza movimentos naturais do dia a dia — como agachar, empurrar, puxar, girar, carregar e saltar — trabalhados com consciência e intensidade adequadas.</p>
+                <p>O objetivo vai além da estética: desenvolver aptidão para as atividades cotidianas, respeitando a rotina e as necessidades de cada pessoa.</p></div>
+              </article>
+              <article className="legacy-detail-card">
+                <img src="/images/clientes/mulher-programa-emagrecimento-academia-quality-1.png" alt="Programa de emagrecimento Quality" loading="lazy" />
+                <div><span>02 · PROGRAMA DE 12 SEMANAS</span><h3>Emagrecimento com acompanhamento.</h3>
+                <p>O programa começa com uma avaliação individual, considerando composição corporal, histórico, hábitos, condições relevantes e objetivos.</p>
+                <p>A partir desse diagnóstico, a equipe organiza o treinamento e as orientações nutricionais para apoiar uma mudança gradual, saudável e sustentável — sem promessas de fórmulas mágicas.</p></div>
+              </article>
+              <article className="legacy-detail-card">
+                <img src="/images/clientes/acompanhamento-nutricional-academia-porto-alegre.jpg" alt="Acompanhamento nutricional" loading="lazy" />
+                <div><span>03 · ACOMPANHAMENTO NUTRICIONAL</span><h3>Alimentação e exercício lado a lado.</h3>
+                <p>Treino e alimentação precisam conversar. O acompanhamento nutricional ajuda a alinhar escolhas alimentares, energia para a prática de exercícios e objetivos individuais.</p>
+                <p>A proposta da Quality é integrar essas frentes em uma rotina possível, com orientação profissional e atenção à saúde como um todo.</p></div>
+              </article>
+            </div>
+            <div className="benefits-panel">
+              <div><span className="eyebrow">BENEFÍCIOS DO TREINAMENTO FUNCIONAL</span><h3>Mais capacidade para fazer o que a vida pede.</h3></div>
+              <ul>
+                <li>Melhora da performance corporal e das habilidades motoras</li>
+                <li>Desenvolvimento de força, flexibilidade, resistência e agilidade</li>
+                <li>Mais consciência corporal, equilíbrio e coordenação</li>
+                <li>Atenção à postura e à qualidade dos movimentos</li>
+                <li>Motivação para construir uma rotina ativa e consistente</li>
+              </ul>
             </div>
           </div>
         </section>
@@ -459,6 +502,16 @@ function Index() {
               <div className="testimonial-stars">★★★★★</div>
               <p>Ana Paula compartilha que mudou sua relação com a academia: encontrou um ambiente agradável, professores competentes e uma equipe que a motiva.</p>
               <div className="testimonial-person"><img src="/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg" alt="" loading="lazy" /><span><strong>Ana Paula Domingues</strong><small>Aluna Quality</small></span></div>
+            </article>
+            <article className="testimonial-card">
+              <div className="testimonial-stars">★★★★★</div>
+              <p>Rubens frequenta a Quality há mais de duas décadas e destaca o cuidado com a saúde, as amizades e o ambiente alegre e relaxante.</p>
+              <div className="testimonial-person"><img src="/images/clientes/aluno-quality-rubens-xavier-250x250.jpg" alt="" loading="lazy" /><span><strong>Rubens Xavier</strong><small>Aluno Quality</small></span></div>
+            </article>
+            <article className="testimonial-card">
+              <div className="testimonial-stars">★★★★★</div>
+              <p>Para Guilherme, a Quality é muito mais que uma academia: é um estilo de vida.</p>
+              <div className="testimonial-person"><img src="/images/clientes/aluno-guilherme-borella-250x250.jpg" alt="" loading="lazy" /><span><strong>Guilherme Borella</strong><small>Aluno Quality</small></span></div>
             </article>
           </div>
         </section>
