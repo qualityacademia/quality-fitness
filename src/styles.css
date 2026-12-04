@@ -1767,3 +1767,103 @@ body {
   .event-thumbnails { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px; }
   .event-gallery-caption { font-size: 12px; }
 }
+
+
+/* Requested focused fixes */
+.header-socials { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.site-header .header-social-facebook,
+.site-header .header-social-instagram {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  color: rgba(255,255,255,.92);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+}
+.site-header .header-social-facebook:hover,
+.site-header .header-social-instagram:hover {
+  color: #fff;
+  background: rgba(255,255,255,.12);
+}
+@media (max-width: 700px) { .header-socials { display: none; } }
+
+/* Keep modal photos fully visible, regardless of their original aspect ratio. */
+.dialog-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(55svh, 480px);
+  object-fit: contain;
+  object-position: center;
+  border-radius: 8px;
+  background: transparent;
+}
+
+/* Nutrition pillars: larger real images and cards that can shrink without text overflow. */
+.nutrition-pillars {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.nutrition-pillars article {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #fff;
+  overflow: hidden;
+}
+.nutrition-pillars img {
+  display: block;
+  width: 112px;
+  height: 112px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+  border-radius: 0;
+}
+.nutrition-pillars h3 {
+  font-size: clamp(17px, 1.7vw, 21px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.nutrition-pillars p {
+  font-size: 13px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.hours-list { margin-block: 24px; }
+.hours-heading {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  color: var(--foreground);
+  font-weight: 700;
+  font-size: 14px;
+}
+.hours-heading > span { display: inline-flex; align-items: center; gap: 9px; }
+.hours-schedule { display: grid; gap: 0; }
+.hours-schedule > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+.hours-schedule dt { color: var(--muted-foreground); }
+.hours-schedule dd { margin: 0; color: var(--foreground); font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) {
+  .nutrition-pillars { gap: 14px; }
+  .nutrition-pillars article { padding: 17px; }
+  .hours-schedule > div { font-size: 11px; }
+}
+@media (max-width: 700px) {
+  .nutrition-pillars { grid-template-columns: 1fr; gap: 14px; }
+  .nutrition-pillars article { display: grid; grid-template-columns: 88px minmax(0,1fr); column-gap: 16px; align-items: center; }
+  .nutrition-pillars img { width: 88px; height: 88px; grid-row: span 2; }
+  .nutrition-pillars h3 { margin: 0; }
+  .nutrition-pillars p { margin-top: 7px; }
+  .hours-schedule > div { font-size: 12px; }
+}
