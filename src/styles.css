@@ -1867,3 +1867,22 @@ body {
   .nutrition-pillars p { margin-top: 7px; }
   .hours-schedule > div { font-size: 12px; }
 }
+
+
+/* Ensure the secondary hero CTA remains readable over the photographic banner. */
+.hero-actions .hero-plans-button {
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.88);
+  background: rgba(12, 35, 17, .72);
+  box-shadow: 0 4px 18px rgba(0,0,0,.16);
+  text-shadow: 0 1px 2px rgba(0,0,0,.28);
+}
+.hero-actions .hero-plans-button:hover {
+  color: #17351d;
+  border-color: #fff;
+  background: #fff;
+}
+.hero-actions .hero-plans-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
