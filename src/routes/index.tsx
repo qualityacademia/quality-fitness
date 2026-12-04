@@ -172,6 +172,17 @@ function Index() {
               </a>
             ))}
           </nav>
+          <Button variant="ghost" size="icon" className="header-social-facebook" asChild>
+            <a
+              href="https://www.facebook.com/Qualitypoa/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook da Quality Fitness"
+              title="Facebook da Quality Fitness"
+            >
+              <Facebook />
+            </a>
+          </Button>
           <Button variant="fitness" className="header-cta" onClick={() => contact()}>
             Agendar aula experimental <ArrowUpRight />
           </Button>
