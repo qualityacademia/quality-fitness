@@ -1766,3 +1766,111 @@ body {
 @media (max-width: 700px) {
   .site-header .header-social-facebook { display: none; }
 }
+
+
+/* Refinement: let the organic cut-out photography breathe inside the activity cards */
+.activity-image {
+  height: 250px;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+.activity-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  object-fit: contain;
+  object-position: center;
+  mix-blend-mode: multiply;
+  filter: none;
+  transform: none;
+}
+.activity-card:hover .activity-image img {
+  transform: none;
+  filter: none;
+}
+.activity-image::after { display: none; }
+.activity-count { z-index: 2; }
+.activity-icon { z-index: 2; }
+
+/* A true photo mosaic: each source image stays whole, including faces and equipment */
+#estrutura .gallery {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  grid-template-rows: 340px;
+  gap: 14px;
+}
+#estrutura .gallery-photo,
+#estrutura .gallery-main {
+  grid-column: auto;
+  grid-row: auto;
+  min-width: 0;
+  height: 340px;
+  padding: 16px;
+  border: 1px solid rgba(0,110,4,.10);
+  border-radius: 18px;
+  background: #edf3e9;
+  overflow: hidden;
+}
+#estrutura .gallery-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+  transition: none;
+  mix-blend-mode: multiply;
+}
+#estrutura .gallery-photo:hover img { transform: none; }
+#estrutura .gallery-photo::after { display: none; }
+#estrutura .gallery-photo > span {
+  left: 14px;
+  right: 14px;
+  bottom: 12px;
+  z-index: 2;
+  padding: 9px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.88);
+  color: #23452b;
+  font-size: 11px;
+  backdrop-filter: blur(8px);
+}
+#estrutura .gallery-photo > span svg { color: #006e04; }
+@media (max-width: 900px) {
+  #estrutura .gallery { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(2,260px); }
+  #estrutura .gallery-photo, #estrutura .gallery-main { height: 260px; }
+  #estrutura .gallery-main { grid-column: span 2; }
+}
+@media (max-width: 600px) {
+  #estrutura .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 220px; gap: 10px; }
+  #estrutura .gallery-photo, #estrutura .gallery-main { height: 220px; padding: 10px; border-radius: 14px; }
+  #estrutura .gallery-main { grid-column: span 2; }
+  #estrutura .gallery-photo > span { left: 8px; right: 8px; bottom: 8px; padding: 7px 9px; font-size: 9px; }
+}
+
+/* One bold typographic signature inside the page, plus the existing closing CTA */
+.watermark-section { overflow: hidden; }
+.section-watermark {
+  color: #006e04;
+  opacity: .11;
+  font-size: clamp(180px, 29vw, 440px);
+  letter-spacing: -.025em;
+  transform: translate(-50%,-50%) rotate(-13deg);
+}
+.section-watermark--compact { opacity: .11; }
+.cta-watermark {
+  color: #006e04;
+  opacity: .10;
+  right: -3%;
+  top: -18%;
+  font-size: clamp(260px, 38vw, 570px);
+  letter-spacing: -.04em;
+  transform: rotate(-13deg);
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .section-watermark { font-size: 155px; opacity: .085; }
+  .cta-watermark { font-size: 210px; top: 20%; right: -28%; opacity: .085; }
+}
