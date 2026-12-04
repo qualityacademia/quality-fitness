@@ -337,9 +337,9 @@ function Index() {
         <section id="estrutura" className="section content-width reveal">
           <div className="section-heading">
             <div>
-              <div className="eyebrow">UM ESPAÇO PARA CUIDAR DE VOCÊ</div>
+              <div className="eyebrow">MAIS DE DUAS DÉCADAS DE EXPERIÊNCIA</div>
               <h2>
-                ESTRUTURA PARA <span>EVOLUIR.</span>
+                UM AMBIENTE QUE <span>ACOLHE.</span>
               </h2>
             </div>
             <p>
