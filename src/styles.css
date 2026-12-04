@@ -1682,75 +1682,6 @@ body {
 .footer-contact { display: flex; align-items: center; gap: 8px; }
 .footer-contact > button { flex-shrink: 0; }
 
-/* Repeated, diagonal QUALITY wordmarks — a real typographic layer, not a gradient */
-.watermark-section {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-.section-watermark {
-  position: absolute;
-  z-index: 0;
-  top: 50%;
-  left: 50%;
-  display: block;
-  width: max-content;
-  max-width: none;
-  color: #006e04;
-  font-size: clamp(118px, 20vw, 300px);
-  font-weight: 900;
-  letter-spacing: .035em;
-  line-height: .78;
-  white-space: nowrap;
-  opacity: .052;
-  pointer-events: none;
-  user-select: none;
-  transform: translate(-50%, -50%) rotate(-14deg);
-}
-.section-watermark--wide {
-  left: 44%;
-  font-size: clamp(150px, 25vw, 360px);
-  letter-spacing: .01em;
-  opacity: .045;
-}
-.section-watermark--compact {
-  top: 60%;
-  left: 57%;
-  font-size: clamp(100px, 16vw, 235px);
-  opacity: .055;
-  transform: translate(-50%, -50%) rotate(-11deg);
-}
-.section-watermark--offset {
-  top: 38%;
-  left: 62%;
-  font-size: clamp(130px, 22vw, 320px);
-  opacity: .04;
-  transform: translate(-50%, -50%) rotate(-17deg);
-}
-.watermark-section > :not(.section-watermark) {
-  position: relative;
-  z-index: 1;
-}
-@media (max-width: 900px) {
-  .legacy-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .benefit-icons-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .section-watermark { font-size: clamp(100px, 25vw, 210px); }
-}
-@media (max-width: 700px) {
-  .activity-image { height: 250px; padding: 14px; }
-  .legacy-services-grid { grid-template-columns: 1fr; }
-  .legacy-services-grid article { min-height: 0; }
-  .benefit-icons-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .benefit-icons-grid article { min-height: 135px; padding: 14px 10px; }
-  .benefit-icons-grid img { width: 66px; height: 66px; }
-  .section-watermark, .section-watermark--wide, .section-watermark--compact, .section-watermark--offset {
-    top: 44%;
-    left: 50%;
-    font-size: clamp(82px, 23vw, 145px);
-    opacity: .045;
-  }
-}
-
 .site-header .header-social-facebook {
   flex: 0 0 auto;
   width: 34px;
@@ -1768,109 +1699,28 @@ body {
 }
 
 
-/* Refinement: let the organic cut-out photography breathe inside the activity cards */
-.activity-image {
-  height: 250px;
-  padding: 0;
+
+
+/* Revert the gallery to its original composition; only protect the group photo framing */
+#estrutura .gallery-photo:last-child img {
+  object-fit: contain;
+  object-position: center top;
   background: transparent;
-  overflow: hidden;
-}
-.activity-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  padding: 0;
-  object-fit: contain;
-  object-position: center;
-  mix-blend-mode: multiply;
-  filter: none;
   transform: none;
 }
-.activity-card:hover .activity-image img {
-  transform: none;
-  filter: none;
-}
-.activity-image::after { display: none; }
-.activity-count { z-index: 2; }
-.activity-icon { z-index: 2; }
+#estrutura .gallery-photo:last-child:hover img { transform: none; }
 
-/* A true photo mosaic: each source image stays whole, including faces and equipment */
-#estrutura .gallery {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr 1fr;
-  grid-template-rows: 340px;
-  gap: 14px;
+/* Ana Karine portrait: remove the pale green panel and show the complete portrait */
+.story-image-wrap {
+  background: transparent;
 }
-#estrutura .gallery-photo,
-#estrutura .gallery-main {
-  grid-column: auto;
-  grid-row: auto;
-  min-width: 0;
-  height: 340px;
-  padding: 16px;
-  border: 1px solid rgba(0,110,4,.10);
-  border-radius: 18px;
-  background: #edf3e9;
-  overflow: hidden;
-}
-#estrutura .gallery-photo img {
-  display: block;
+.story-image-wrap > img {
   width: 100%;
-  height: 100%;
+  height: 480px;
   object-fit: contain;
-  object-position: center;
-  transform: none;
-  transition: none;
-  mix-blend-mode: multiply;
-}
-#estrutura .gallery-photo:hover img { transform: none; }
-#estrutura .gallery-photo::after { display: none; }
-#estrutura .gallery-photo > span {
-  left: 14px;
-  right: 14px;
-  bottom: 12px;
-  z-index: 2;
-  padding: 9px 12px;
-  border-radius: 999px;
-  background: rgba(255,255,255,.88);
-  color: #23452b;
-  font-size: 11px;
-  backdrop-filter: blur(8px);
-}
-#estrutura .gallery-photo > span svg { color: #006e04; }
-@media (max-width: 900px) {
-  #estrutura .gallery { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(2,260px); }
-  #estrutura .gallery-photo, #estrutura .gallery-main { height: 260px; }
-  #estrutura .gallery-main { grid-column: span 2; }
-}
-@media (max-width: 600px) {
-  #estrutura .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 220px; gap: 10px; }
-  #estrutura .gallery-photo, #estrutura .gallery-main { height: 220px; padding: 10px; border-radius: 14px; }
-  #estrutura .gallery-main { grid-column: span 2; }
-  #estrutura .gallery-photo > span { left: 8px; right: 8px; bottom: 8px; padding: 7px 9px; font-size: 9px; }
-}
-
-/* One bold typographic signature inside the page, plus the existing closing CTA */
-.watermark-section { overflow: hidden; }
-.section-watermark {
-  color: #006e04;
-  opacity: .11;
-  font-size: clamp(180px, 29vw, 440px);
-  letter-spacing: -.025em;
-  transform: translate(-50%,-50%) rotate(-13deg);
-}
-.section-watermark--compact { opacity: .11; }
-.cta-watermark {
-  color: #006e04;
-  opacity: .10;
-  right: -3%;
-  top: -18%;
-  font-size: clamp(260px, 38vw, 570px);
-  letter-spacing: -.04em;
-  transform: rotate(-13deg);
-  white-space: nowrap;
+  object-position: center top;
 }
 @media (max-width: 700px) {
-  .section-watermark { font-size: 155px; opacity: .085; }
-  .cta-watermark { font-size: 210px; top: 20%; right: -28%; opacity: .085; }
+  .story-image-wrap { min-height: 360px; }
+  .story-image-wrap > img { height: 360px; }
 }
