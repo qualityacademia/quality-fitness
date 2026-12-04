@@ -18,6 +18,7 @@ import {
   Zap,
   MoveUpRight,
   Instagram,
+  Facebook,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
@@ -83,7 +84,7 @@ const activities = [
   {
     title: "Treinamento funcional",
     category: "MOVIMENTO PARA A VIDA",
-    image: "/images/clientes/grupo-pessoas-funcional-personalizado-porto-alegre-1.jpg",
+    image: "/images/clientes/mulher-funcional-personalizado-academia-lindoia-1.jpg",
     icon: Activity,
     description: "Exercícios baseados nos movimentos do dia a dia, com foco em mobilidade, força, equilíbrio e condicionamento.",
     detail:
@@ -92,7 +93,7 @@ const activities = [
   {
     title: "Programa de emagrecimento",
     category: "PROGRAMA DE 12 SEMANAS",
-    image: "/images/clientes/homem-programa-emagrecimento-academia-porto-alegre.jpg",
+    image: "/images/clientes/programa-emagrecimento-palmas-quality.png",
     icon: Zap,
     description: "Uma proposta que une exercício, avaliação e orientação para construir hábitos mais saudáveis.",
     detail:
@@ -101,7 +102,7 @@ const activities = [
   {
     title: "Acompanhamento nutricional",
     category: "ALIMENTAÇÃO E SAÚDE",
-    image: "/images/clientes/mulher-funcional-personalizado-academia-lindoia-1.jpg",
+    image: "/images/clientes/imagens-site-quality-nutricionista-600x600.jpg",
     icon: Users,
     description: "Orientação nutricional alinhada ao seu treino, seus hábitos e seus objetivos.",
     detail:
@@ -347,10 +348,12 @@ function Index() {
             <p>Além do treino, a trajetória da Quality reúne serviços e experiências que ajudam a olhar para o corpo e para a saúde de forma integrada.</p>
           </div>
           <div className="legacy-services-grid">
-            <article><span>01</span><h3>Avaliação física</h3><p>Um ponto de partida para conhecer medidas, composição corporal e informações importantes para orientar o planejamento.</p></article>
-            <article><span>02</span><h3>Avaliação postural</h3><p>Um olhar sobre postura, desequilíbrios e padrões de movimento para orientar um treino mais consciente.</p></article>
-            <article><span>03</span><h3>Grupo de corrida</h3><p>Treinos pensados para diferentes níveis de prática, com orientação e incentivo para evoluir com segurança.</p></article>
-            <article><span>04</span><h3>Treinão semanal</h3><p>Circuitos intervalados de alta intensidade, com duração curta e proposta dinâmica. A atividade semanal combina treino funcional, aula coletiva e uma competição saudável para renovar a motivação.</p></article>
+            <article><span>01</span><h3>Treinamento funcional personalizado</h3><p>Uma proposta construída em torno do seu objetivo, com movimentos funcionais e orientação individualizada para melhorar a performance no cotidiano.</p></article>
+            <article><span>02</span><h3>Avaliação física</h3><p>Um primeiro passo para conhecer medidas, composição corporal, hábitos e objetivos e orientar um programa de treinamento coerente.</p></article>
+            <article><span>03</span><h3>Acompanhamento nutricional</h3><p>Orientação alimentar alinhada ao treino e às necessidades individuais, para apoiar saúde, energia e evolução.</p></article>
+            <article><span>04</span><h3>Avaliação postural</h3><p>Um olhar sobre postura, desequilíbrios musculares e padrões de movimento para orientar um treino mais consciente.</p></article>
+            <article><span>05</span><h3>Grupo de corrida</h3><p>Treinos para diferentes níveis de prática, com planejamento individual e acompanhamento profissional nas atividades de rua.</p></article>
+            <article><span>06</span><h3>Treinão e aulas coletivas</h3><p>Uma experiência coletiva e dinâmica que combina possibilidades do treinamento funcional, circuitos intervalados e integração entre alunos. No site original, a Quality descreve a atividade como semanal e com uma competição saudável para estimular a motivação.</p></article>
           </div>
         </section>
 
@@ -403,19 +406,19 @@ function Index() {
             </div>
             <div className="legacy-detail-grid">
               <article className="legacy-detail-card">
-                <img src="/images/clientes/treinamento-funcional-personalizado-academia-quality-porto-alegre.jpg" alt="Treinamento funcional personalizado" loading="lazy" />
+                <img src="/images/clientes/grupo-muleres-treino-funcional-academia-porto-alegre.jpg" alt="Grupo de alunas em treinamento funcional na Quality" loading="lazy" />
                 <div><span>01 · TREINAMENTO FUNCIONAL</span><h3>Preparar o corpo para a vida.</h3>
                 <p>O treinamento funcional utiliza movimentos naturais do dia a dia — como agachar, empurrar, puxar, girar, carregar e saltar — trabalhados com consciência e intensidade adequadas.</p>
                 <p>O objetivo vai além da estética: desenvolver aptidão para as atividades cotidianas, respeitando a rotina e as necessidades de cada pessoa.</p></div>
               </article>
               <article className="legacy-detail-card">
-                <img src="/images/clientes/mulher-programa-emagrecimento-academia-quality-1.png" alt="Programa de emagrecimento Quality" loading="lazy" />
+                <img src="/images/clientes/mulher-trrino-emagrecimento-palmas-1.png" alt="Aluna durante treino do programa de emagrecimento" loading="lazy" />
                 <div><span>02 · PROGRAMA DE 12 SEMANAS</span><h3>Emagrecimento com acompanhamento.</h3>
                 <p>O programa começa com uma avaliação individual, considerando composição corporal, histórico, hábitos, condições relevantes e objetivos.</p>
                 <p>A partir desse diagnóstico, a equipe organiza o treinamento e as orientações nutricionais para apoiar uma mudança gradual, saudável e sustentável — sem promessas de fórmulas mágicas.</p></div>
               </article>
               <article className="legacy-detail-card">
-                <img src="/images/clientes/acompanhamento-nutricional-academia-porto-alegre.jpg" alt="Acompanhamento nutricional" loading="lazy" />
+                <img src="/images/clientes/grupo-nutricionista-academia-quality-porto-alegre.jpg" alt="Acompanhamento nutricional na Quality Fitness" loading="lazy" />
                 <div><span>03 · ACOMPANHAMENTO NUTRICIONAL</span><h3>Alimentação e exercício lado a lado.</h3>
                 <p>Treino e alimentação precisam conversar. O acompanhamento nutricional ajuda a alinhar escolhas alimentares, energia para a prática de exercícios e objetivos individuais.</p>
                 <p>A proposta da Quality é integrar essas frentes em uma rotina possível, com orientação profissional e atenção à saúde como um todo.</p></div>
@@ -430,6 +433,18 @@ function Index() {
                 <li>Atenção à postura e à qualidade dos movimentos</li>
                 <li>Motivação para construir uma rotina ativa e consistente</li>
               </ul>
+            </div>
+            <div className="benefit-icons-grid" aria-label="Dez benefícios do treinamento funcional">
+              <article><img src="/images/clientes/melhoria-performance-corporal-motoras.png" alt="" loading="lazy" /><span>Performance e habilidades motoras</span></article>
+              <article><img src="/images/clientes/motivacao-exercicios.png" alt="" loading="lazy" /><span>Motivação para se movimentar</span></article>
+              <article><img src="/images/clientes/educacao-corpor.png" alt="" loading="lazy" /><span>Educação corporal</span></article>
+              <article><img src="/images/clientes/percepcao-movimentos.png" alt="" loading="lazy" /><span>Percepção dos movimentos</span></article>
+              <article><img src="/images/clientes/melhoria-postura.png" alt="" loading="lazy" /><span>Melhora da postura</span></article>
+              <article><img src="/images/clientes/crescimento-muscular-simetria-2.png" alt="" loading="lazy" /><span>Desenvolvimento muscular</span></article>
+              <article><img src="/images/clientes/qualificacao-saude-coluna.png" alt="" loading="lazy" /><span>Saúde da coluna</span></article>
+              <article><img src="/images/clientes/equilibrioestatico-dinamido.png" alt="" loading="lazy" /><span>Equilíbrio estático e dinâmico</span></article>
+              <article><img src="/images/clientes/potencializacao-forca-muscular-1.png" alt="" loading="lazy" /><span>Força muscular</span></article>
+              <article><img src="/images/clientes/auxili-tratamento-lesoes.png" alt="" loading="lazy" /><span>Auxílio no tratamento e reabilitação de lesões</span></article>
             </div>
           </div>
         </section>
@@ -460,17 +475,17 @@ function Index() {
             <Button
               variant="ghost"
               className="gallery-photo"
-              onClick={() => setPhoto({ image: "/images/clientes/equipamentos-academia-funcional-porto-alegre-1.jpg", title: "Equipamentos de treinamento" })}
+              onClick={() => setPhoto({ image: "/images/clientes/equipamento-especializado-funcional-academia.png", title: "Equipamentos de treinamento" })}
             >
-              <img src="/images/clientes/equipamentos-academia-funcional-porto-alegre-1.jpg" alt="Equipamentos utilizados nos treinos da Quality" loading="lazy" />
+              <img src="/images/clientes/equipamento-especializado-funcional-academia.png" alt="Equipamento especializado para treinamento funcional na Quality" loading="lazy" />
               <span>Equipamentos de treino <MoveUpRight /></span>
             </Button>
             <Button
               variant="ghost"
               className="gallery-photo"
-              onClick={() => setPhoto({ image: "/images/clientes/grupo-pessoas-academia-treino-funcional-porto-alegre.jpg", title: "Treinamento em grupo" })}
+              onClick={() => setPhoto({ image: "/images/clientes/grupo-mulheres-academia-porto-alegre.jpg", title: "Alunas da Quality" })}
             >
-              <img src="/images/clientes/grupo-pessoas-academia-treino-funcional-porto-alegre.jpg" alt="Alunos em atividade funcional na Quality" loading="lazy" />
+              <img src="/images/clientes/grupo-mulheres-academia-porto-alegre.jpg" alt="Alunas reunidas na Quality Fitness" loading="lazy" />
               <span>Movimento em grupo <MoveUpRight /></span>
             </Button>
           </div>
@@ -520,8 +535,8 @@ function Index() {
         <section id="planos" className="section section-muted plans-section">
           <div className="content-width reveal">
             <div className="section-heading">
-              <div><div className="eyebrow">UM PLANO QUE FAZ SENTIDO PARA VOCÊ</div><h2>SEU OBJETIVO. <span>NOSSO ACOMPANHAMENTO.</span></h2></div>
-              <p>Na Quality, a proposta é entender sua rotina e seus objetivos antes de indicar o melhor caminho. Consulte modalidades, planos e mensalidades diretamente com a equipe.</p>
+              <div><div className="eyebrow">MODALIDADES E PROGRAMAS</div><h2>SEU OBJETIVO. <span>NOSSO ACOMPANHAMENTO.</span></h2></div>
+              <p>A estrutura desta seção segue os serviços apresentados no site original: treinamento funcional, programa de emagrecimento de 12 semanas e acompanhamento nutricional. A equipe orienta sobre formatos de atendimento e valores conforme seu objetivo.</p>
             </div>
             <div className="plans-grid">
               <article className="plan-card">
@@ -635,6 +650,17 @@ function Index() {
             ))}
           </nav>
           <div className="footer-contact">
+            <Button variant="ghost" size="icon" asChild>
+              <a
+                href="https://www.facebook.com/Qualitypoa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook da Quality Fitness"
+                title="Facebook da Quality Fitness"
+              >
+                <Facebook />
+              </a>
+            </Button>
             <Button variant="ghost" size="icon" asChild>
               <a
                 href={business.instagram}
