@@ -1733,3 +1733,37 @@ body {
   .story-image-wrap { min-height: 360px; }
   .story-image-wrap > img { height: 360px; }
 }
+
+/* Original Quality archive additions use the current semantic palette. */
+.founder-section { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.founder-photo { margin: 0; }
+.founder-photo img { height: 400px; object-fit: contain; background: var(--photo-surface); }
+.founder-photo figcaption { color: var(--muted-foreground); font-size: 12px; margin-top: 14px; }
+.founder-section p { color: var(--muted-foreground); font-size: 14px; line-height: 1.9; margin-top: 20px; }
+.founder-section button { margin-top: 24px; }
+.nutrition-pillars { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 32px; margin-block: 48px; }
+.nutrition-pillars article { min-width: 0; border-top: 1px solid var(--border); padding-top: 24px; }
+.nutrition-pillars img { width: 84px; height: 84px; object-fit: contain; background: var(--photo-surface); border-radius: 8px; }
+.nutrition-pillars h3 { font-size: 20px; margin-top: 20px; color: var(--foreground); }
+.nutrition-pillars p { font-size: 13px; line-height: 1.8; margin-top: 12px; color: var(--muted-foreground); }
+.full-testimonial-link { align-self: flex-start; padding: 0; margin-bottom: 24px; color: var(--primary); }
+.testimonial-dialog { max-height: 85svh; overflow-y: auto; }
+.testimonial-dialog blockquote { margin: 0; white-space: pre-line; line-height: 1.85; font-size: 14px; color: var(--foreground); }
+.event-gallery { margin-top: 40px; }
+.event-gallery-main { width: 100%; height: auto; aspect-ratio: 22 / 10; padding: 0; background: var(--photo-surface); border-radius: 8px; }
+.event-gallery-main img { width: 100%; height: 100%; object-fit: contain; }
+.event-gallery-caption { display: flex; gap: 20px; align-items: center; justify-content: space-between; padding-block: 18px; color: var(--foreground); font-size: 13px; }
+.event-gallery-caption > div { display: flex; gap: 8px; flex-shrink: 0; }
+.event-thumbnails { display: grid; grid-template-columns: repeat(10,minmax(0,1fr)); gap: 10px; }
+.event-thumbnail { padding: 0; height: auto; aspect-ratio: 1; border-radius: 4px; border: 2px solid transparent; overflow: hidden; }
+.event-thumbnail[aria-pressed="true"] { border-color: var(--primary); }
+.event-thumbnail img { height: 100%; width: 100%; object-fit: cover; }
+.official-contacts { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; margin-bottom: 24px; font-size: 13px; }
+.official-contacts a { display: inline-flex; align-items: center; gap: 8px; }
+.official-contacts button { color: inherit; padding: 0; }
+@media (max-width: 700px) {
+  .founder-section, .nutrition-pillars { grid-template-columns: 1fr; gap: 28px; }
+  .founder-photo img { height: 320px; }
+  .event-thumbnails { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px; }
+  .event-gallery-caption { font-size: 12px; }
+}

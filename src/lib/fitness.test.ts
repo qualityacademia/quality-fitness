@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { business, plans, whatsappLink } from "./fitness";
 
 describe("Fitness contact and plans", () => {
+  it("keeps the original five-day free pass", () => {
+    expect(business.freePassDays).toBe(5);
+  });
   it("routes contacts to the official gym number", () => {
     expect(whatsappLink(business.whatsapp, "Olá!")).toBe(
       "https://wa.me/555181583300?text=Ol%C3%A1!",

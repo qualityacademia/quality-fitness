@@ -35,3 +35,6 @@ use the editor.
 - Use semantic OKLCH tokens and fitness Button variants for all page styling and actions to preserve the brand design system.
 - Store stock photos as Lovable asset pointers and label the gallery illustrative so reference photography is not represented as the actual facility.
 - Keep white-backed cutout photos on a matching photo-surface token without overlays, and give portrait gallery photos a vertical track with separate captions to preserve their framing.
+
+- Keep legacy testimonials, event image mappings and nutrition pillars in src/lib/quality-content.ts so original source material stays separate from page presentation.
+- Reuse the existing official photo archive at public/images/clientes without duplicating or renaming its files; preserve the reference document’s filename mapping.

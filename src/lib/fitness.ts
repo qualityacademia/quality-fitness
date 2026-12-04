@@ -3,6 +3,8 @@ export const business = {
   address: "Av. Panamericana, 1156 - Jardim Lindóia, Porto Alegre - RS, 91050-000, Brasil",
   instagram: "https://www.instagram.com/fitnessquality/",
   appointmentBased: true,
+  freePassDays: 5,
+  email: "qualityacademia@gmail.com",
 };
 
 export function whatsappLink(phone: string, message: string): string | null {

@@ -23,6 +23,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { business, whatsappLink } from "@/lib/fitness";
+import { testimonials, eventPhotos, nutritionPillars } from "@/lib/quality-content";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -110,13 +111,6 @@ const activities = [
   },
 ];
 
-const testimonials = [
-  { name: "Jorge Namba", image: "/images/clientes/aluno-jorge-namba-250x250.jpg", quote: "O exercício físico sempre fez parte da minha vida. Na Quality encontro profissionais comprometidos, parceiros e preocupados com o desempenho dos alunos. Com a convivência, os colegas tornam-se amigos." },
-  { name: "Kátia Costa", image: "/images/clientes/aluna-quality-katia-costa-250x250.jpg", quote: "Uma das razões que me motivam a sair do trabalho direto para a academia é o ambiente acolhedor, cercada por uma equipe qualificada e preocupada com o nosso bem-estar." },
-  { name: "Ana Paula Domingues", image: "/images/clientes/aluna-quality-ana-paula-domingues-250x250.jpg", quote: "Nunca fui muito fã de exercícios, mas o ambiente agradável, os professores competentes e a direção focada na satisfação dos alunos mudaram minha opinião. Hoje minhas horas na academia são felizes." },
-  { name: "Rubens Xavier", image: "/images/clientes/aluno-quality-rubens-xavier-250x250.jpg", quote: "Frequento a academia há 22 anos. Aqui encontro cuidado com minha saúde, amizade e um ambiente alegre e relaxante." },
-  { name: "Guilherme Borella", image: "/images/clientes/aluno-guilherme-borella-250x250.jpg", quote: "Muito mais que uma academia, a Quality para mim é um estilo de vida." },
-];
 
 function Logo() {
   return (
@@ -138,6 +132,9 @@ function Index() {
   const [activity, setActivity] = useState<(typeof activities)[number] | null>(null);
   const [photo, setPhoto] = useState<{ image: string; title: string } | null>(null);
   const [testimonialIndex, setTestimonialIndex] = useState(0);
+  const [fullTestimonial, setFullTestimonial] = useState<(typeof testimonials)[number] | null>(null);
+  const [eventIndex, setEventIndex] = useState(0);
+  const activeEvent = eventPhotos[eventIndex];
   const activeTestimonial = testimonials[testimonialIndex] ?? testimonials[0];
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -297,7 +294,7 @@ function Index() {
             <p>A Quality Fitness nasceu em 1997 como um studio de treinamento personalizado, com uma ideia que continua no centro de tudo: olhar para cada pessoa de forma única e ajudar a construir uma relação mais saudável com o movimento.</p>
             <p>Ao longo dessa trajetória, aprendemos que o desafio nem sempre é saber o que fazer — muitas vezes, é encontrar motivação, orientação e um ambiente acolhedor para seguir em frente. Por isso, nossos programas respeitam a individualidade e acompanham cada etapa da evolução.</p>
             <p>Mais do que oferecer exercícios, queremos fazer parte de uma mudança possível, consistente e que faça sentido na vida real.</p>
-            <p>Ana Karine, fundadora da Quality, cresceu cercada pelo esporte. Inspirada pela trajetória do pai como preparador físico, encontrou na natação uma paixão: foi recordista gaúcha e campeã sul-americana master. A disciplina e a determinação aprendidas no esporte ajudaram a moldar a visão que deu origem à Quality.</p>
+            <p id="ana-karine">Ana Karine, fundadora da Quality, cresceu cercada pelo esporte. Inspirada pela trajetória do pai como preparador físico de grandes clubes do Rio Grande do Sul e da Seleção Brasileira de juniores, encontrou na natação uma paixão: foi recordista gaúcha e campeã sul-americana master. A disciplina e a determinação aprendidas no esporte ajudaram a moldar a visão que deu origem à Quality.</p>
             <p>Graduada em Educação Física e especialista em Medicina do Esporte pela UFRGS, Ana decidiu em 1997 levar sua experiência a mais pessoas. Seu propósito: mostrar que o exercício pode transformar vidas, inclusive de quem nunca se identificou com academias ou atividades físicas.</p>
             <div className="story-signature"><strong>Quality Fitness</strong><span>Movimento, saúde e cuidado desde 1997.</span></div>
           </div>
@@ -305,6 +302,20 @@ function Index() {
             <img src="/images/clientes/ana-karine-academia-quality-porto-alegre.png" alt="Ana Karine, fundadora da Quality Fitness" loading="lazy" />
             <div className="story-image-caption"><strong>Ana Karine</strong><span>Fundadora da Quality Fitness</span></div>
             <span className="story-year">1997</span>
+          </div>
+        </section>
+
+        <section className="section founder-section content-width reveal">
+          <figure className="founder-photo">
+            <img src="/images/clientes/ana-karine-academia-quality-fitness-treino-funcional.jpg" alt="Ana Karine acompanhando o treinamento na Quality Fitness" loading="lazy" />
+            <figcaption>Ana Karine · movimento, disciplina e cuidado.</figcaption>
+          </figure>
+          <div>
+            <div className="eyebrow">DO ESPORTE PARA A VIDA</div>
+            <h2>MUDANDO <span>VIDAS.</span></h2>
+            <p>Na natação, Ana Karine encontrou mais do que conquistas: aprendeu sobre disciplina e determinação. Foi recordista gaúcha e campeã sul-americana master — experiências que inspiraram sua escolha profissional.</p>
+            <p>Graduada em Educação Física e especialista em Medicina do Esporte pela UFRGS, fundou a Quality em 1997 para aproximar o exercício da vida das pessoas, com atenção individual, acolhimento e acompanhamento.</p>
+            <Button variant="fitnessOutline" onClick={() => contact()}>Conhecer a Quality <ArrowUpRight /></Button>
           </div>
         </section>
 
@@ -365,7 +376,7 @@ function Index() {
             <article><span>03</span><h3>Acompanhamento nutricional</h3><p>Orientação alimentar alinhada ao treino e às necessidades individuais, para apoiar saúde, energia e evolução.</p></article>
             <article><span>04</span><h3>Avaliação postural</h3><p>Um olhar sobre postura, desequilíbrios musculares e padrões de movimento para orientar um treino mais consciente.</p></article>
             <article><span>05</span><h3>Grupo de corrida</h3><p>Treinos para diferentes níveis de prática, com planejamento individual e acompanhamento profissional nas atividades de rua.</p></article>
-            <article><span>06</span><h3>Treinão e aulas coletivas</h3><p>Uma experiência coletiva e dinâmica que combina possibilidades do treinamento funcional, circuitos intervalados e integração entre alunos. No site original, a Quality descreve a atividade como semanal e com uma competição saudável para estimular a motivação.</p></article>
+            <article><span>06</span><h3>Treinão e aulas coletivas</h3><p>Uma experiência coletiva e dinâmica que combina possibilidades do treinamento funcional, circuitos intervalados e integração entre alunos. O incentivo do grupo torna cada encontro uma oportunidade de evoluir juntos.</p></article>
           </div>
         </section>
 
@@ -414,27 +425,35 @@ function Index() {
           <div className="content-width reveal">
             <div className="section-heading">
               <div><div className="eyebrow">ENTENDA NOSSA PROPOSTA</div><h2>MOVIMENTO COM <span>PROPÓSITO.</span></h2></div>
-              <p>O conteúdo que sempre fez parte da Quality, agora apresentado com uma linguagem mais clara e a identidade visual renovada.</p>
+              <p>Treinamento, alimentação e acompanhamento individual para construir uma rotina mais saudável.</p>
             </div>
             <div className="legacy-detail-grid">
-              <article className="legacy-detail-card">
+              <article id="funcional" className="legacy-detail-card">
                 <img src="/images/clientes/grupo-muleres-treino-funcional-academia-porto-alegre.jpg" alt="Grupo de alunas em treinamento funcional na Quality" loading="lazy" />
                 <div><span>01 · TREINAMENTO FUNCIONAL</span><h3>Preparar o corpo para a vida.</h3>
                 <p>O treinamento funcional utiliza movimentos naturais do dia a dia — como agachar, empurrar, puxar, girar, carregar e saltar — trabalhados com consciência e intensidade adequadas.</p>
                 <p>O objetivo vai além da estética: desenvolver aptidão para as atividades cotidianas, respeitando a rotina e as necessidades de cada pessoa.</p></div>
               </article>
-              <article className="legacy-detail-card">
+              <article id="programa-emagrecimento" className="legacy-detail-card">
                 <img src="/images/clientes/mulher-trrino-emagrecimento-palmas-1.png" alt="Aluna durante treino do programa de emagrecimento" loading="lazy" />
                 <div><span>02 · PROGRAMA DE 12 SEMANAS</span><h3>Emagrecimento com acompanhamento.</h3>
                 <p>O programa começa com uma avaliação individual, considerando composição corporal, histórico, hábitos, condições relevantes e objetivos.</p>
                 <p>A partir desse diagnóstico, a equipe organiza o treinamento e as orientações nutricionais para apoiar uma mudança gradual, saudável e sustentável — sem promessas de fórmulas mágicas.</p></div>
               </article>
-              <article className="legacy-detail-card">
+              <article id="nutricionista" className="legacy-detail-card">
                 <img src="/images/clientes/grupo-nutricionista-academia-quality-porto-alegre.jpg" alt="Acompanhamento nutricional na Quality Fitness" loading="lazy" />
                 <div><span>03 · ACOMPANHAMENTO NUTRICIONAL</span><h3>Alimentação e exercício lado a lado.</h3>
                 <p>Treino e alimentação precisam conversar. O acompanhamento nutricional ajuda a alinhar escolhas alimentares, energia para a prática de exercícios e objetivos individuais.</p>
                 <p>A proposta da Quality é integrar essas frentes em uma rotina possível, com orientação profissional e atenção à saúde como um todo.</p></div>
               </article>
+            </div>
+            <div className="nutrition-pillars">
+              {nutritionPillars.map((pillar) => (
+                <article key={pillar.title}>
+                  <img src={`/images/clientes/${pillar.image}`} alt="" loading="lazy" />
+                  <h3>{pillar.title}</h3><p>{pillar.text}</p>
+                </article>
+              ))}
             </div>
             <div className="benefits-panel">
               <div><span className="eyebrow">BENEFÍCIOS DO TREINAMENTO FUNCIONAL</span><h3>Mais capacidade para fazer o que a vida pede.</h3></div>
@@ -512,8 +531,9 @@ function Index() {
           <div className="testimonial-carousel" aria-label="Depoimentos de alunos">
             <div className="testimonials-grid">
               <article className="testimonial-card testimonial-active" aria-live="polite">
-                <div className="testimonial-stars" aria-label="Depoimento de aluno">★★★★★</div>
+                <span className="eyebrow">RELATO DE QUEM TREINA AQUI</span>
                 <p>“{activeTestimonial?.quote}”</p>
+                <Button variant="link" className="full-testimonial-link" onClick={() => activeTestimonial && setFullTestimonial(activeTestimonial)}>Ler relato completo <ArrowUpRight /></Button>
                 <div className="testimonial-person">
                   <img src={activeTestimonial?.image} alt="" loading="lazy" />
                   <span><strong>{activeTestimonial?.name}</strong><small>Aluno(a) Quality</small></span>
@@ -528,6 +548,7 @@ function Index() {
               </div>
             </div>
           </div>
+          <p className="image-note">Depoimentos publicados no site original da Quality. Os tempos de frequência referem-se à época de cada relato.</p>
         </section>
 
         <section id="eventos" className="section events-section">
@@ -541,6 +562,23 @@ function Index() {
               <article className="event-card"><img src="/images/clientes/evento-academia-quality-porto-alegre.jpg" alt="Evento e integração entre alunos da Quality" loading="lazy" /><div><span>COMUNIDADE</span><h3>Encontros que inspiram</h3><p>Momentos com profissionais e convidados para aprender e se inspirar a cuidar da saúde.</p></div></article>
               <article className="event-card"><img src="/images/clientes/grupo-alunos-evento-quality.jpg" alt="Alunos reunidos em evento da Quality Fitness" loading="lazy" /><div><span>JUNTOS É MELHOR</span><h3>Uma comunidade de verdade</h3><p>Mais convivência, amizade e incentivo para manter o movimento presente na rotina.</p></div></article>
             </div>
+            {activeEvent && (
+              <div className="event-gallery" aria-label="Galeria de eventos da Quality">
+                <Button variant="ghost" className="event-gallery-main" aria-label={`Ampliar foto: ${activeEvent.title}`} onClick={() => setPhoto(activeEvent)}>
+                  <img src={activeEvent.image} alt={activeEvent.title} loading="lazy" />
+                </Button>
+                <div className="event-gallery-caption" aria-live="polite">
+                  <span>{activeEvent.title} · {eventIndex + 1} / {eventPhotos.length}</span>
+                  <div>
+                    <Button variant="outline" size="icon" aria-label="Foto anterior do evento" onClick={() => setEventIndex((i) => (i + eventPhotos.length - 1) % eventPhotos.length)}><ChevronLeft /></Button>
+                    <Button variant="outline" size="icon" aria-label="Próxima foto do evento" onClick={() => setEventIndex((i) => (i + 1) % eventPhotos.length)}><ChevronRight /></Button>
+                  </div>
+                </div>
+                <div className="event-thumbnails">
+                  {eventPhotos.map((event, i) => <Button key={event.image} variant="ghost" className="event-thumbnail" aria-label={`Ver foto ${i + 1}: ${event.title}`} aria-pressed={i === eventIndex} onClick={() => setEventIndex(i)}><img src={event.thumbnail} alt="" loading="lazy" /></Button>)}
+                </div>
+              </div>
+            )}
           </div>
         </section>
 
@@ -548,7 +586,7 @@ function Index() {
           <div className="content-width reveal">
             <div className="section-heading">
               <div><div className="eyebrow">MODALIDADES E PROGRAMAS</div><h2>SEU OBJETIVO. <span>NOSSO ACOMPANHAMENTO.</span></h2></div>
-              <p>A estrutura desta seção segue os serviços apresentados no site original: treinamento funcional, programa de emagrecimento de 12 semanas e acompanhamento nutricional. A equipe orienta sobre formatos de atendimento e valores conforme seu objetivo.</p>
+              <p>Treinamento funcional, programa de emagrecimento e acompanhamento nutricional. Consulte nossa equipe para conhecer formatos de atendimento, disponibilidade e valores conforme seu objetivo.</p>
             </div>
             <div className="plans-grid">
               <article className="plan-card">
@@ -599,6 +637,7 @@ function Index() {
               </Button>
             </div>
             <div id="localizacao" className="location">
+              <span id="contato" />
               <div className="map-surface">
                 <iframe
                   title="Localização da Quality Fitness no Google Maps"
@@ -640,7 +679,7 @@ function Index() {
               <span>PODE COMEÇAR AQUI.</span>
             </h2>
             <Button variant="fitness" size="lg" onClick={() => contact("Olá! Quero saber mais sobre o free pass de 5 dias da Quality Fitness.")}>
-              Experimentar 5 dias grátis <ArrowUpRight />
+              Experimentar {business.freePassDays} dias grátis <ArrowUpRight />
             </Button>
           </div>
           <span className="cta-watermark" aria-hidden="true">
@@ -693,6 +732,10 @@ function Index() {
           <MapPin size={14} />
           {business.address}
         </div>
+        <div className="official-contacts">
+          <a href={`mailto:${business.email}`}>{business.email} <ArrowUpRight size={14} /></a>
+          <Button variant="link" onClick={() => contact()}>WhatsApp da Quality <MessageCircle size={16} /></Button>
+        </div>
         <div className="footer-bottom">
           <span>© 2026 Academia Quality Fitness. Todos os direitos reservados.</span>
           <span>SAÚDE EM MOVIMENTO.</span>
@@ -708,6 +751,13 @@ function Index() {
       >
         <MessageCircle />
       </Button>
+      <Dialog open={fullTestimonial !== null} onOpenChange={(open) => { if (!open) setFullTestimonial(null); }}>
+        <DialogContent className="testimonial-dialog">
+          <DialogTitle>{fullTestimonial?.name}</DialogTitle>
+          <DialogDescription>Relato original publicado pela Quality Fitness. Experiências individuais não representam garantia de resultados nem substituem orientação médica.</DialogDescription>
+          {fullTestimonial && <blockquote>{fullTestimonial.fullQuote}</blockquote>}
+        </DialogContent>
+      </Dialog>
       <Dialog open={contactOpen} onOpenChange={setContactOpen}>
         <DialogContent>
           <DialogTitle>Vamos dar o próximo passo?</DialogTitle>
@@ -746,7 +796,7 @@ function Index() {
       >
         <DialogContent className="gallery-dialog">
           <DialogTitle>{photo?.title}</DialogTitle>
-          <DialogDescription>Imagens ilustrativas da experiência de treinamento.</DialogDescription>
+          <DialogDescription>Registro do acervo original da Quality Fitness.</DialogDescription>
           {photo && <img src={photo.image} alt={photo.title} />}
         </DialogContent>
       </Dialog>
