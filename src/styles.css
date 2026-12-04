@@ -1939,3 +1939,30 @@ body {
     grid-row: 1 / span 2;
   }
 }
+
+/* Mobile: services must use two columns (six cards = three rows), not three narrow columns. */
+@media (max-width: 700px) {
+  .services-section { padding-block: 64px; }
+  .legacy-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .legacy-services-grid article {
+    min-width: 0;
+    min-height: 0;
+    padding: 18px 16px;
+    border-radius: 16px;
+  }
+  .legacy-services-grid h3 {
+    margin-top: 14px;
+    font-size: 16px;
+    line-height: 1.28;
+    overflow-wrap: anywhere;
+  }
+  .legacy-services-grid p {
+    margin-top: 9px;
+    font-size: 12px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+}
